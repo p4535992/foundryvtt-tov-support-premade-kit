@@ -386,9 +386,27 @@
     },
     {
       "library": "cartoon",
+      "path": "sound-fx/fire/sfx_fire_02_swoosh.ogg",
+      "sha": "97f4fe8d352050d35577fdaf96879a849a6f0397",
+      "size": 31773
+    },
+    {
+      "library": "cartoon",
+      "path": "sound-fx/liquid/sfx_liquid_04_splash.ogg",
+      "sha": "5eea62c32555e01ba2f66da7e7d120b844e904e5",
+      "size": 35186
+    },
+    {
+      "library": "cartoon",
       "path": "sound-fx/liquid/sfx_liquid_05_splash.ogg",
       "sha": "e0da9707fe7b7dcdf013a9db4ab429e517a77735",
       "size": 11269
+    },
+    {
+      "library": "cartoon",
+      "path": "sound-fx/liquid/sfx_liquid_08_splash.ogg",
+      "sha": "2c609092ef3503fcc254e919e9dbe9f0b035158b",
+      "size": 22567
     },
     {
       "library": "cartoon",
@@ -398,9 +416,111 @@
     },
     {
       "library": "cartoon",
+      "path": "sound-fx/liquid/sfx_liquid_14_bubbles.ogg",
+      "sha": "40a01ee9ce7cba010c4932c80ccc9f156549ccde",
+      "size": 25835
+    },
+    {
+      "library": "cartoon",
+      "path": "sound-fx/misc/sfx_misc_flip_02.ogg",
+      "sha": "a8c17ac995290048c30047a89fadcf7cf15681f1",
+      "size": 30930
+    },
+    {
+      "library": "cartoon",
+      "path": "sound-fx/misc/sfx_misc_hit_punch_01.ogg",
+      "sha": "26c3aeaac8594a40bbd23212114a144484e9ab2f",
+      "size": 16126
+    },
+    {
+      "library": "cartoon",
+      "path": "sound-fx/misc/sfx_misc_hit_punch_02.ogg",
+      "sha": "cd37d226732ffbb43fc77409b835f82f8442b42c",
+      "size": 33416
+    },
+    {
+      "library": "cartoon",
+      "path": "sound-fx/misc/sfx_misc_hit_punch_03.ogg",
+      "sha": "2d1ccd3c85fd41c8a378ebfa8af9ece0cc96c430",
+      "size": 13891
+    },
+    {
+      "library": "cartoon",
+      "path": "sound-fx/misc/sfx_misc_slash_01_clash.ogg",
+      "sha": "15771c72481877c06ebc18502b47121c14a9c70c",
+      "size": 34743
+    },
+    {
+      "library": "cartoon",
+      "path": "sound-fx/misc/sfx_misc_slash_02_clash.ogg",
+      "sha": "2db16ecd3837fc70d00f52037aa270eee117125c",
+      "size": 27515
+    },
+    {
+      "library": "cartoon",
+      "path": "sound-fx/misc/sfx_misc_slash_03_clash.ogg",
+      "sha": "66ae21b4f79b2211b5e6b9a21a4432137be01cf4",
+      "size": 15706
+    },
+    {
+      "library": "cartoon",
+      "path": "sound-fx/misc/sfx_misc_slash_04_clash_ringing.ogg",
+      "sha": "6e541453590e5a586d83a2659c7263a345b278ad",
+      "size": 29369
+    },
+    {
+      "library": "cartoon",
+      "path": "sound-fx/sparks/sfx_sparks_03_electricity.ogg",
+      "sha": "0ca011ccd4859cd595b0ac0d1a5b9f60feeb557a",
+      "size": 22283
+    },
+    {
+      "library": "cartoon",
+      "path": "sound-fx/swoosh/sfx_swoosh_20.ogg",
+      "sha": "3b6ccc3735675b5acc04ff6d466c9e128765bf95",
+      "size": 35001
+    },
+    {
+      "library": "cartoon",
       "path": "sound-fx/swoosh/sfx_swoosh_fast_01.ogg",
       "sha": "b137e70ba372ec69a04e263582daa055e3c1da5a",
       "size": 12390
+    },
+    {
+      "library": "cartoon",
+      "path": "sound-fx/swoosh/sfx_swoosh_fast_05.ogg",
+      "sha": "36aab68efbcf0f1d4a9f147295a01f8989acbecd",
+      "size": 22784
+    },
+    {
+      "library": "cartoon",
+      "path": "sound-fx/swoosh/sfx_swoosh_fast_06.ogg",
+      "sha": "e1316fd4b16c8556f4f42c6c89afd8b19cd98efd",
+      "size": 21441
+    },
+    {
+      "library": "cartoon",
+      "path": "sound-fx/swoosh/sfx_swoosh_fast_07.ogg",
+      "sha": "b9851726727b2e2b0eb2034c56e8fa7bc66a7923",
+      "size": 23879
+    },
+    {
+      "library": "cartoon",
+      "path": "sound-fx/swoosh/sfx_swoosh_fast_08.ogg",
+      "sha": "37c82857cbdd0b283529d374a4a849b10efa9eb9",
+      "size": 34037
+    },
+    {
+      "library": "cartoon",
+      "path": "sound-fx/swoosh/sfx_swoosh_fast_09.ogg",
+      "sha": "726bd37155afcf9ba02c12a011d9c6c9c6ff2dea",
+      "size": 11799
+    },
+    {
+      "library": "cartoon",
+      "path": "sound-fx/swoosh/sfx_swoosh_fast_10.ogg",
+      "sha": "e7113a2cdf6b2e3b4c6c3cd0868288d38aebd9c7",
+      "size": 18904
     },
     {
       "library": "cartoon",
