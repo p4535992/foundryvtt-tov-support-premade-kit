@@ -506,6 +506,36 @@
     },
     {
       "library": "classic",
+      "path": "spell-effects/energy/energy_explosion_CIRCLE_04.webm",
+      "sha": "9e34523fa2b07a66bed7b76832ed57572c005c7d",
+      "size": 213642
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/energy_throw_RAY_01.webm",
+      "sha": "aa3eddd649c8f0575fc86d597d4bf8cc72662aaf",
+      "size": 270930
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/energy_throw_RAY_02.webm",
+      "sha": "7f5a62275e505ae4b076f5fa9efa97e65e50c68d",
+      "size": 265927
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/energy_throw_RAY_04.webm",
+      "sha": "25e6c9ee4c570fb97f801adf5ee4f838b07b095b",
+      "size": 266496
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/energy_throw_RAY_05.webm",
+      "sha": "42a7394a49559d0a59813285bdd5ff6bbb840801",
+      "size": 268301
+    },
+    {
+      "library": "classic",
       "path": "spell-effects/fire/fire_ball_RAY_02.webm",
       "sha": "0243f3847d09d7d6cd9df1d1fc50eba483317263",
       "size": 211295
@@ -554,9 +584,39 @@
     },
     {
       "library": "classic",
+      "path": "spell-effects/misc/skull_blast_CIRCLE_02.webm",
+      "sha": "45c409b56fbf57a7eac1d5bf1b7276789f710cc8",
+      "size": 265371
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/misc/skull_blast_CIRCLE_03.webm",
+      "sha": "f2c6b57b395b714ccfc571b9197512ce969e6c29",
+      "size": 258845
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/misc/skull_blast_CIRCLE_05.webm",
+      "sha": "37f49af8dd2accd399dba441eb7a4421de23fbe0",
+      "size": 258430
+    },
+    {
+      "library": "classic",
       "path": "spell-effects/scifi/arrow_straight_01.webm",
       "sha": "de102e0fe14ca1adc5dbb4cf9a3fe3dd76d460fc",
       "size": 9144
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/scifi/laser_barrage_01.webm",
+      "sha": "0271cba3348610554e67648041f0747e9894c5f8",
+      "size": 222913
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/scifi/shotgun_blast_01.webm",
+      "sha": "631c802637518c7a1b4a8a29c2468a0478833be7",
+      "size": 137644
     },
     {
       "library": "classic",
