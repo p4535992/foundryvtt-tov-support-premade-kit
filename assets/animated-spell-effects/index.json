@@ -878,9 +878,141 @@
     },
     {
       "library": "cartoon",
+      "path": "spell-effects/cartoon/magic/aura_CIRCLE_01.webm",
+      "sha": "2d5e2d423ebf00a04f9bdc847ada57a472323012",
+      "size": 617253
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/magic/helix_RECTANGLE_01.webm",
+      "sha": "c6346f9c99b2a34b7715ce78a6d58f1c7f8c13e8",
+      "size": 162508
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/magic/magic_chaotic_curves_RECTANGLE_01.webm",
+      "sha": "6ea87ecbef828afe58433cfc23e58053ab016328",
+      "size": 148243
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/magic/magic_explosion_symbol_CIRCLE_02.webm",
+      "sha": "ad3b8e4dc106345c7e95bfb888a5eafb63684bb4",
+      "size": 144530
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/magic/magic_explosion_symbol_CIRCLE.webm",
+      "sha": "d9484475fd216213ee4dba3012cec38c1b1622bf",
+      "size": 260986
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/magic/magic_gloop_RECTANGLE_01.webm",
+      "sha": "6065d3bda48205e89ea08b09f0be55427f6cc56d",
+      "size": 131255
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/magic/magic_gloop_RECTANGLE_02.webm",
+      "sha": "97cc410bfe830f0b0a63e6f387a75a1c58aa8d8d",
+      "size": 125718
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/magic/magic_impact_SQUARE_01.webm",
+      "sha": "319c98102200804ed5f868e0a5b08a25ad9e4241",
+      "size": 70012
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/magic/magic_impact_SQUARE_02.webm",
+      "sha": "04d93a7b9b95a8ac061ad65f186aeb7981bff468",
+      "size": 39598
+    },
+    {
+      "library": "cartoon",
       "path": "spell-effects/cartoon/magic/magic_impact_SQUARE_03.webm",
       "sha": "72f871abccdd5f3812dad41c91077fd67ef7756f",
       "size": 33364
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/magic/magic_sphere_1token_SQUARE.webm",
+      "sha": "cbb46c4ae7bb0fbfb2315f03384fb9a6a87240c0",
+      "size": 90266
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/magic/magic_swish_RECTANGLE_01.webm",
+      "sha": "5c10b8fab80dd3aa7de142df326f8da66c1aa0ea",
+      "size": 37044
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/magic/magic_swish_SQUARE_01.webm",
+      "sha": "b1b2e845e72420581207507d8146f4044f477e00",
+      "size": 40912
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/magic/magic_swish_SQUARE_02.webm",
+      "sha": "3d19c7ce1f2b528ed719600a6730704bf140549e",
+      "size": 45276
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/magic/magic_swish_SQUARE_03.webm",
+      "sha": "c324513dfce7a4052d2bbd8881d0dff799b01655",
+      "size": 40004
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/magic/magic_swish_SQUARE_04.webm",
+      "sha": "f84068d18fa63f3e08817e32ca646f5423561871",
+      "size": 42388
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/magic/magic_swish_SQUARE_05.webm",
+      "sha": "27f9ebd34b8067406ace772be96274e0d702fc8a",
+      "size": 45450
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/magic/mind_sliver_LINE.webm",
+      "sha": "84f148c160f85dccf84203f338f3b780da3b93d2",
+      "size": 134222
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/magic/portal_square_blue_SQUARE.webm",
+      "sha": "001d64caab6809fa9251e2c8efb8b6e1c7c95304",
+      "size": 106630
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/magic/portal_square_green_SQUARE.webm",
+      "sha": "0798d07b035900f6816b832f669fa55fb1714f1b",
+      "size": 108058
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/magic/portal_square_purple_SQUARE.webm",
+      "sha": "82e322f27afbb6bc3b16dd128508b625086cfaef",
+      "size": 107305
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/magic/portal_square_red_SQUARE.webm",
+      "sha": "66a5c17fe6063001b39ce565785bb3d850959dfb",
+      "size": 107560
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/magic/portal_square_yellow_SQUARE.webm",
+      "sha": "3cf7434d93049773c19b70013be755c05fa6fb58",
+      "size": 112071
     },
     {
       "library": "cartoon",
