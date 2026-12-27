@@ -43,17 +43,17 @@ CPR, Midi-QOL, DAE or any other D&D5e automation engine.
 These independent, media-only collections are also used by our sister project.
 Their original legacy Foundry scripts are not executed.
 
-| Collection | WebM committed / upstream | OGG committed / upstream | Declared license |
+| Collection | WebM upstream | OGG upstream | Declared license |
 | --- | ---: | ---: | --- |
-| [Animated Spell Effects: Cartoon](https://github.com/jendave/animated-spell-effects-cartoon) | 7 / 845 | 4 / 151 | GPL v3 |
-| [Animated Spell Effects](https://github.com/jackkerouac/animated-spell-effects) | 7 / 376 | 0 / 0 | GPL v3 |
-| Total | 14 / 1,221 | 4 / 151 | |
+| [Animated Spell Effects: Cartoon](https://github.com/jendave/animated-spell-effects-cartoon) | 845 | 151 | GPL v3 |
+| [Animated Spell Effects](https://github.com/jackkerouac/animated-spell-effects) | 376 | 0 | GPL v3 |
+| Total | 1,221 | 151 | |
 
 > [!IMPORTANT]
-> The initial import contains 18 original media files (1,104,877 bytes),
-> not the complete 1.33 GB collection. They are regular committed files,
-> not submodules. The index contains only files present in this repository.
-> The importer below is provided to complete the remaining media import.
+> Media are being committed incrementally as regular Git files, not submodules.
+> The complete upstream library is approximately 1.33 GB. See the
+> [local asset index](assets/animated-spell-effects/index.json) for the exact
+> files currently included. The importer below can complete the remaining import.
 
 Original artist and author: Jack Kerouac. See
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), the preserved

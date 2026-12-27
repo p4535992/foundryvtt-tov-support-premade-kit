@@ -56,6 +56,48 @@
     },
     {
       "library": "cartoon",
+      "path": "spell-effects/cartoon/air/air_blast_CONE_01.webm",
+      "sha": "8612c4e19a20784e749da102c406d0008e07aa60",
+      "size": 287461
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/air/air_blast_CONE_02.webm",
+      "sha": "c7ff7a6367ff434855732266c2d2e2d7379d1ffb",
+      "size": 293190
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/air/air_blast_CONE_03.webm",
+      "sha": "f547bac1ccf8f583a52271ac309d12b95047fb5b",
+      "size": 288029
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/air/air_blast_CONE_04.webm",
+      "sha": "a616241302e3812866ff3800eb5fe5a73885eaeb",
+      "size": 280752
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/air/air_blast_CONE_05.webm",
+      "sha": "bfc2c7a24d361f491bad7c55855bedf7c05933ad",
+      "size": 284979
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/air/air_bolt_RAY_01.webm",
+      "sha": "3b3e91ff48a2209d1001ee311a07e49fb2e2620d",
+      "size": 67114
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/air/air_bolt_SQUARE_01.webm",
+      "sha": "c0b4dfc92150c822cc8b27ebcf4cf63c4eaa8fbf",
+      "size": 46844
+    },
+    {
+      "library": "cartoon",
       "path": "spell-effects/cartoon/air/air_bolt_SQUARE_02.webm",
       "sha": "38285dbf6120c77d7b1fa2c34f13c144293f9ffa",
       "size": 24521

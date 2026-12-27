@@ -1,8 +1,8 @@
 # Versioned animation libraries
 
 The files under `animated-spell-effects/` are regular, tracked files, not Git
-submodules, Git LFS pointers or remote URLs. The initial committed selection
-contains **14 WebM and 4 OGG**. The full pinned libraries contain 1,221 WebM and
+submodules, Git LFS pointers or remote URLs. Media are imported incrementally; the current index lists the
+exact committed selection. The full pinned libraries contain 1,221 WebM and
 151 OGG (approximately 1.33 GB); they have not all been imported yet.
 
 `sources.json` records the exact upstream revisions and expected totals.
