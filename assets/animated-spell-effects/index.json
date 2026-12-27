@@ -62,9 +62,87 @@
     },
     {
       "library": "cartoon",
+      "path": "sound-fx/energy/sfx_energy_04_digital_swoosh.ogg",
+      "sha": "614fc4b3ed57894649b776848f4fb8e02fc11b9b",
+      "size": 25835
+    },
+    {
+      "library": "cartoon",
+      "path": "sound-fx/energy/sfx_energy_05_digital_swoosh.ogg",
+      "sha": "bb70de1a67db5def6adc26584cc7bb3602d7bb72",
+      "size": 39157
+    },
+    {
+      "library": "cartoon",
+      "path": "sound-fx/energy/sfx_energy_06.ogg",
+      "sha": "4c4193349bfbdb7c0d1359b63c790003a27523da",
+      "size": 66525
+    },
+    {
+      "library": "cartoon",
+      "path": "sound-fx/energy/sfx_energy_07.ogg",
+      "sha": "63aa517a882fa6662e662fed8fb4e3ca40542ced",
+      "size": 49577
+    },
+    {
+      "library": "cartoon",
+      "path": "sound-fx/energy/sfx_energy_08_blaster.ogg",
+      "sha": "8fe563d482a06bf931d1816a0176e34e087f6c2c",
+      "size": 29106
+    },
+    {
+      "library": "cartoon",
       "path": "sound-fx/energy/sfx_energy_09_blaster.ogg",
       "sha": "a85411a68ea40adee1f9e308fbd3ee4d8dcd1b87",
       "size": 18853
+    },
+    {
+      "library": "cartoon",
+      "path": "sound-fx/energy/sfx_energy_10_blaster.ogg",
+      "sha": "0be2d3bd3024297acd3b3d5eb81714e781546928",
+      "size": 21547
+    },
+    {
+      "library": "cartoon",
+      "path": "sound-fx/energy/sfx_energy_11_blaster.ogg",
+      "sha": "569d4c22a0010d4c7c3396d6efbd91a8d70df42a",
+      "size": 29477
+    },
+    {
+      "library": "cartoon",
+      "path": "sound-fx/energy/sfx_energy_12_digital_swoosh.ogg",
+      "sha": "b683838335d402dc9f74d0c38f8e39f1ec9ecd99",
+      "size": 86376
+    },
+    {
+      "library": "cartoon",
+      "path": "sound-fx/energy/sfx_energy_13_digital_swoosh.ogg",
+      "sha": "2eb29341e79a9192b9145dc2214d9276b58555cb",
+      "size": 84652
+    },
+    {
+      "library": "cartoon",
+      "path": "sound-fx/energy/sfx_energy_14_digital_swoosh.ogg",
+      "sha": "c6d682ef96cd9a9e37aa295dab8e8f9969d8f4de",
+      "size": 74451
+    },
+    {
+      "library": "cartoon",
+      "path": "sound-fx/energy/sfx_energy_15_digital_swoosh.ogg",
+      "sha": "684a89228ab2a783ffdf3483854cc43b502eb043",
+      "size": 119182
+    },
+    {
+      "library": "cartoon",
+      "path": "sound-fx/energy/sfx_energy_17_digital_swoosh.ogg",
+      "sha": "50dd830d5ffa7c27b1da57ee85ccadfa56bfbe76",
+      "size": 59386
+    },
+    {
+      "library": "cartoon",
+      "path": "sound-fx/energy/sfx_energy_18_digital_swoosh.ogg",
+      "sha": "08295297187c54ee69fa8d158400aa4f5c220792",
+      "size": 58100
     },
     {
       "library": "cartoon",
