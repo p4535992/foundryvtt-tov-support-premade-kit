@@ -650,6 +650,18 @@
     },
     {
       "library": "classic",
+      "path": "spell-effects/earth/earth-hole_RECTANGLE_01.webm",
+      "sha": "1ef8aec3602d2453b799d287852f20996dd95013",
+      "size": 1450522
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/earth/earth-ploughed_SQUARE_01.webm",
+      "sha": "a7205d2e502299fb649afce0e8eda2056f8f73e4",
+      "size": 1280804
+    },
+    {
+      "library": "classic",
       "path": "spell-effects/energy/energy_explosion_CIRCLE_01.webm",
       "sha": "d8727c07ff1e397cabcdf8707d782e9ebd802417",
       "size": 199345
@@ -689,6 +701,66 @@
       "path": "spell-effects/fire/fire_ball_RAY_02.webm",
       "sha": "0243f3847d09d7d6cd9df1d1fc50eba483317263",
       "size": 211295
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/ice/frost_beam_RAY_01.webm",
+      "sha": "3d14dc5c5dd2e5e7588060affec52cf611c6d01d",
+      "size": 2827610
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/ice/frost_beam_RAY_02.webm",
+      "sha": "1d3e3c389d78a7419d8e1a833dcc8a7f1e2ffeec",
+      "size": 974333
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/ice/frost_CONE_01.webm",
+      "sha": "4a2ae8afda90d457c91707984943109d75b479a3",
+      "size": 701478
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/ice/frost_CONE_02.webm",
+      "sha": "e3518cf9442d2b7aba7b45aeac50196ac0626ec9",
+      "size": 767325
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/ice/frost_CONE_03.webm",
+      "sha": "02a2dfcd80efcda6c519152310f64d1d1a0c3b9c",
+      "size": 745773
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/ice/frost_CONE_04.webm",
+      "sha": "e39ad5a49ebee96f23d973ceb9b6b794d8eb97f8",
+      "size": 1005975
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/ice/frost_CONE_05.webm",
+      "sha": "e0d284d3db0fadf4787fde76a8a3d25c470f2f42",
+      "size": 720410
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/ice/frost_CONE_06.webm",
+      "sha": "dba31c72a3ca583da4fc63f2971f72802f0ad461",
+      "size": 485974
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/ice/frost_CONE_07.webm",
+      "sha": "c9fc564090971808e941a97d86456bc8ad91bae2",
+      "size": 700971
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/ice/ice_ball_RAY_01.webm",
+      "sha": "1a1b813de67000c023df1cf9a337edd5594b163e",
+      "size": 412940
     },
     {
       "library": "classic",
@@ -752,9 +824,21 @@
     },
     {
       "library": "classic",
+      "path": "spell-effects/scifi/antimatter_beam_01.webm",
+      "sha": "6abeae23f7df5707b1ba42072f64ef4939432a4f",
+      "size": 507663
+    },
+    {
+      "library": "classic",
       "path": "spell-effects/scifi/arrow_straight_01.webm",
       "sha": "de102e0fe14ca1adc5dbb4cf9a3fe3dd76d460fc",
       "size": 9144
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/scifi/bullet_barrage_01.webm",
+      "sha": "1d5fd566867ced95d46d204cdc059ea1a3276df5",
+      "size": 300864
     },
     {
       "library": "classic",
