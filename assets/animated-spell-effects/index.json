@@ -686,6 +686,114 @@
     },
     {
       "library": "cartoon",
+      "path": "spell-effects/cartoon/explosions/explosions_01_800x800.webm",
+      "sha": "34a7a2f7ac7b80085cc88a477707dd65befda908",
+      "size": 289877
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/explosions/explosions_02_800x800.webm",
+      "sha": "6dd60eddb0088e703a32c293945b0daa602880ae",
+      "size": 248412
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/explosions/explosions_03_800x800.webm",
+      "sha": "740d3ac74c1822e29c65d28158327d2b64119fb2",
+      "size": 269760
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/explosions/explosions_04_800x800.webm",
+      "sha": "a2340847b42e3096ce7d65ca84f788b43cc5df04",
+      "size": 254738
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/explosions/explosions_05_800x800.webm",
+      "sha": "b4ae27d9285473355d83b43b56ccfb1c45605527",
+      "size": 270276
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/explosions/explosions_06_800x800.webm",
+      "sha": "c6f927e61810ed237db778f3f62c1c3e86e423f1",
+      "size": 263444
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/explosions/explosions_07_800x800.webm",
+      "sha": "2141e3b78ae7d5539439f2f5922d5faf5b13e1e7",
+      "size": 325185
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/explosions/explosions_08_800x800.webm",
+      "sha": "c177e4dd77fae20bebe8021a4b58ac00eba6609b",
+      "size": 261023
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/explosions/explosions_09_800x800.webm",
+      "sha": "99d2a44a0a7da24eba04906376401a44a775da3c",
+      "size": 271817
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/explosions/explosions_10_800x800.webm",
+      "sha": "22e559a9baaf3a59815d83e0236c33952c3cf80a",
+      "size": 247665
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/explosions/explosions_11_800x800.webm",
+      "sha": "8cace1b79368834dc48845f287c93444f401577c",
+      "size": 273959
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/explosions/explosions_12_800x800.webm",
+      "sha": "a6470f72578f3e07b1868cd0ad7ffd17a7ceaba9",
+      "size": 312402
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/explosions/explosions_13_800x800.webm",
+      "sha": "4619dfda06eb675b5722bd20915581daed7e2d8e",
+      "size": 233992
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/explosions/explosions_14_800x800.webm",
+      "sha": "961d33685069713688d9709f75d7ac1b3062917e",
+      "size": 246260
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/explosions/explosions_15_800x800.webm",
+      "sha": "93a1eb57e4f574c6a50f1c0d84bacba1bfb59b83",
+      "size": 251553
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/explosions/explosions_16_800x800.webm",
+      "sha": "f276a1f88fad37c318230f9eeebe2de57ac899b2",
+      "size": 284020
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/explosions/explosions_17_800x800.webm",
+      "sha": "f5adc58afd70098bb1da2efa8c6c95508193e1de",
+      "size": 466614
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/explosions/explosions_18_800x800.webm",
+      "sha": "31598a6d896e794c79a00277bfa488527a351e09",
+      "size": 259847
+    },
+    {
+      "library": "cartoon",
       "path": "spell-effects/cartoon/fire/fire_08_800x800.webm",
       "sha": "39f5085dcd449240d5c84b97dc3719301457148f",
       "size": 34480
