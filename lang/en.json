@@ -1,0 +1,10 @@
+{
+  "TOVSUPPORTPREMADEKIT": {
+    "Settings": {
+      "Debug": {
+        "Name": "Enable debug logging",
+        "Hint": "Print local asset and module diagnostics to the browser console."
+      }
+    }
+  }
+}

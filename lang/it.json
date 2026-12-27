@@ -1,0 +1,10 @@
+{
+  "TOVSUPPORTPREMADEKIT": {
+    "Settings": {
+      "Debug": {
+        "Name": "Abilita il log di debug",
+        "Hint": "Mostra nella console del browser le informazioni sugli asset locali e sui moduli."
+      }
+    }
+  }
+}

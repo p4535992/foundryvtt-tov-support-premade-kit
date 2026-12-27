@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "complete": false,
+  "sources": [
+    {
+      "id": "cartoon",
+      "repository": "https://github.com/jendave/animated-spell-effects-cartoon",
+      "commit": "fb106f4e796cac3612105e5bfc15bd1b26eefb7a",
+      "license": "GPL-3.0",
+      "licenseBlob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "videoCount": 845,
+      "audioCount": 151,
+      "bytes": 242117612
+    },
+    {
+      "id": "classic",
+      "repository": "https://github.com/jackkerouac/animated-spell-effects",
+      "commit": "436fa96d7e9e97f8e6116c19c65f495d269f8093",
+      "license": "GPL-3.0",
+      "licenseBlob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "videoCount": 376,
+      "audioCount": 0,
+      "bytes": 1087897326
+    }
+  ],
+  "entries": [
+    {
+      "library": "cartoon",
+      "path": "sound-fx/energy/sfx_energy_09_blaster.ogg",
+      "sha": "a85411a68ea40adee1f9e308fbd3ee4d8dcd1b87",
+      "size": 18853
+    },
+    {
+      "library": "cartoon",
+      "path": "sound-fx/liquid/sfx_liquid_05_splash.ogg",
+      "sha": "e0da9707fe7b7dcdf013a9db4ab429e517a77735",
+      "size": 11269
+    },
+    {
+      "library": "cartoon",
+      "path": "sound-fx/liquid/sfx_liquid_09_bubbles.ogg",
+      "sha": "0b83ad2be18d55cdf86fdcdda4b80a174be641b4",
+      "size": 8427
+    },
+    {
+      "library": "cartoon",
+      "path": "sound-fx/swoosh/sfx_swoosh_fast_01.ogg",
+      "sha": "b137e70ba372ec69a04e263582daa055e3c1da5a",
+      "size": 12390
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/air/air_blast_CIRCLE_01.webm",
+      "sha": "d900bf39e4b264c70d70c13e7966ff414b04a0c6",
+      "size": 104343
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/air/air_bolt_SQUARE_02.webm",
+      "sha": "38285dbf6120c77d7b1fa2c34f13c144293f9ffa",
+      "size": 24521
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/earth/earth_explosion_SQUARE_02.webm",
+      "sha": "7b8d7640c6e0a03a9e5b5ab5cd25bdb8eef3ba40",
+      "size": 35316
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/fire/fire_08_800x800.webm",
+      "sha": "39f5085dcd449240d5c84b97dc3719301457148f",
+      "size": 34480
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/magic/magic_impact_SQUARE_03.webm",
+      "sha": "72f871abccdd5f3812dad41c91077fd67ef7756f",
+      "size": 33364
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_117_800x800.webm",
+      "sha": "601d3eeb83dd35753e8f7691845ad46ece6402df",
+      "size": 23285
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/water_splash_SQUARE_02.webm",
+      "sha": "5074cd07d81a7920bccaf8ca10216a83ef9a78c1",
+      "size": 36033
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/air/clouds_lightning_CIRCLE_01.webm",
+      "sha": "782e84221c25f9b5c9d068459c21e651a823b9e7",
+      "size": 79881
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/earth/earth-cracks_SQUARE_01.webm",
+      "sha": "dc3be26870627341daaf55b525e0234699fc2c18",
+      "size": 80870
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/energy_explosion_CIRCLE_01.webm",
+      "sha": "d8727c07ff1e397cabcdf8707d782e9ebd802417",
+      "size": 199345
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/fire/fire_ball_RAY_02.webm",
+      "sha": "0243f3847d09d7d6cd9df1d1fc50eba483317263",
+      "size": 211295
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/magic/magic_explosion_CIRCLE_05.webm",
+      "sha": "b9a5125703bb2b653e86a77464759ba49a0418b3",
+      "size": 150880
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/scifi/arrow_straight_01.webm",
+      "sha": "de102e0fe14ca1adc5dbb4cf9a3fe3dd76d460fc",
+      "size": 9144
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/scifi/slash_01.webm",
+      "sha": "a004114af652e988991cb87db28620e88aaef73b",
+      "size": 31181
+    }
+  ]
+}

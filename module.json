@@ -1,0 +1,53 @@
+{
+  "id": "tov-support-premade-kit",
+  "title": "ToV Support Premade Kit",
+  "description": "Independent premade automation and animation framework for Tales of the Valiant and the Black Flag Roleplaying system.",
+  "version": "0.1.0",
+  "compatibility": {
+    "minimum": "14.371",
+    "maximum": "14"
+  },
+  "authors": [
+    {
+      "name": "p4535992",
+      "url": "https://github.com/p4535992"
+    }
+  ],
+  "esmodules": [
+    "scripts/module.mjs"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    },
+    {
+      "lang": "it",
+      "name": "Italiano",
+      "path": "lang/it.json"
+    }
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "black-flag",
+        "type": "system"
+      }
+    ],
+    "requires": [],
+    "recommends": [
+      {
+        "id": "sequencer",
+        "type": "module"
+      },
+      {
+        "id": "tokenmagic",
+        "type": "module"
+      }
+    ]
+  },
+  "packs": [],
+  "url": "https://github.com/p4535992/foundryvtt-tov-support-premade-kit",
+  "readme": "README.md"
+}
