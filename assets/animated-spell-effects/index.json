@@ -26,6 +26,42 @@
   "entries": [
     {
       "library": "cartoon",
+      "path": "sound-fx/debris/sfx_debris_01_explosion_impact.ogg",
+      "sha": "af9f425ce6f4a6dcbd4c247fe6a9e6b1471b9652",
+      "size": 44052
+    },
+    {
+      "library": "cartoon",
+      "path": "sound-fx/debris/sfx_debris_02_explosion_impact.ogg",
+      "sha": "ebdcdd5880eb880ca01346b8861cd87866823368",
+      "size": 25326
+    },
+    {
+      "library": "cartoon",
+      "path": "sound-fx/debris/sfx_debris_03_explosion_impact.ogg",
+      "sha": "6c1a878fc0390a410b977f3e28e361930c4bd919",
+      "size": 48590
+    },
+    {
+      "library": "cartoon",
+      "path": "sound-fx/debris/sfx_debris_04_explosion_impact.ogg",
+      "sha": "ab6932c9eb00263c0ebf6ab90bf97ca27659b084",
+      "size": 65055
+    },
+    {
+      "library": "cartoon",
+      "path": "sound-fx/debris/sfx_debris_05_explosion_impact.ogg",
+      "sha": "71ec0ed611cb40226175c8a09a312fd8241d081f",
+      "size": 60905
+    },
+    {
+      "library": "cartoon",
+      "path": "sound-fx/debris/sfx_debris_06_explosion_impact.ogg",
+      "sha": "ba3bb14f810c390cf4bb8df08d1f3dd0bf8caeb4",
+      "size": 38237
+    },
+    {
+      "library": "cartoon",
       "path": "sound-fx/energy/sfx_energy_09_blaster.ogg",
       "sha": "a85411a68ea40adee1f9e308fbd3ee4d8dcd1b87",
       "size": 18853
