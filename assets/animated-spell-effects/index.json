@@ -6002,9 +6002,165 @@
     },
     {
       "library": "classic",
+      "path": "spell-effects/air/air_gust_CIRCLE_01.webm",
+      "sha": "f843f85a7e3e3f0652867f2b6912215445a3ca7b",
+      "size": 3281143
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/air/air_whisps_CIRCLE_01.webm",
+      "sha": "8396ab2c054d1fe17fce1b718ec87ccea46991c6",
+      "size": 5157703
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/air/black_smoke_RAY_01.webm",
+      "sha": "e13783f941c4ae22d6d6519c5ab76718ce4b88d8",
+      "size": 1036450
+    },
+    {
+      "library": "classic",
       "path": "spell-effects/air/clouds_lightning_CIRCLE_01.webm",
       "sha": "782e84221c25f9b5c9d068459c21e651a823b9e7",
       "size": 79881
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/air/clouds_lightning_SQUARE_02.webm",
+      "sha": "1730e32f75ef7586aeb16494b62e618577ded2c9",
+      "size": 824495
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/air/dust_blast_CONE_01.webm",
+      "sha": "9b234332c96e0de64afadf80d1db74309e9fc54f",
+      "size": 541944
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/air/dust_blast_CONE_02.webm",
+      "sha": "a222e598d5d09d3453190b2ed182e5de5796ed98",
+      "size": 531905
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/air/dust_explosions_CIRCLE.webm",
+      "sha": "227b3c720066889ba3dd7ff79e759d329c8168f8",
+      "size": 4893775
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/air/magical_smoke_column_CIRCLE.webm",
+      "sha": "f1eba4bfe5297e39180d1b46524b1cb33a8180bc",
+      "size": 980091
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/air/rotating_smoke_eye_CIRCLE.webm",
+      "sha": "4ed0fb16281fdc783ac68bce1de3416d35239b82",
+      "size": 1921514
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/air/shockwave_01_transcentre.webm",
+      "sha": "120d70f8fcc625a16538f69f7e622589458b67ee",
+      "size": 1432642
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/air/shockwave_CIRCLE_01.webm",
+      "sha": "68c28dc0d4c89c5ad76d1184f7c5a150658a5bc4",
+      "size": 3506462
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/air/shockwave_CIRCLE_02.webm",
+      "sha": "47b62aeb9d795bf62177aef52b101d6684f8a49c",
+      "size": 5263228
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/air/smoke_blast_RAY_01.webm",
+      "sha": "5edafd2c8e43d76d0dc57bfd620274946dcd6725",
+      "size": 425552
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/air/smoke_CONE.webm",
+      "sha": "98c7e2299a3819d2a0c4612b98c95abf9c3f293b",
+      "size": 1269518
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/air/smoke_explosion_CIRCLE_01.webm",
+      "sha": "2030f62ce68b3e88c91d29313f9b15c354dcd30a",
+      "size": 1393026
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/air/smoke_explosion_CIRCLE_02.webm",
+      "sha": "beeca0a186cfa0d26132adbcdf1bb5f4fa0a9515",
+      "size": 566991
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/air/smoke_explosion_CIRCLE_03.webm",
+      "sha": "34ed7609e9f7bfe03adf68acbf75b3b2667efadc",
+      "size": 566729
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/air/smoke_explosion_CIRCLE_04.webm",
+      "sha": "6a6726d8fa76130d959599a2aaed69ac20c6ec4e",
+      "size": 565570
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/air/smoke_explosion_CIRCLE_05.webm",
+      "sha": "e74e4b41864ea1c2f3c8d9c50a0e95543e6fa768",
+      "size": 561838
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/air/smoke_pillar_SQUARE_01.webm",
+      "sha": "3dbc2fc56e0c3dd022baded31eeb4ddfcf889393",
+      "size": 400275
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/air/storm_ball_CIRCLE_01.webm",
+      "sha": "c0128ffde7c3893b233564da8179c1961a643d82",
+      "size": 3453037
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/air/storm_ball_CIRCLE_02.webm",
+      "sha": "da1d886922bca73156512c7ea6d46c82116e7fdb",
+      "size": 1815068
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/air/storm_ball_CIRCLE_03.webm",
+      "sha": "944cdfa82b225a216f83dca39fe99cd401ab5c93",
+      "size": 1620300
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/air/storm_ball_CIRCLE_04.webm",
+      "sha": "0460901e3e0178b5ecf310fd6d660ffbc59f304d",
+      "size": 1734516
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/air/storm_ball_CIRCLE_05.webm",
+      "sha": "ed985559d26f33e31ff6912faefca52ad2ab6550",
+      "size": 2907336
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/air/wind_blast_RAY_01.webm",
+      "sha": "0dd8cfd7bbcfe5e9ddcfb73183fdac9c59118a01",
+      "size": 508700
     },
     {
       "library": "classic",
@@ -6023,6 +6179,66 @@
       "path": "spell-effects/earth/earth-ploughed_SQUARE_01.webm",
       "sha": "a7205d2e502299fb649afce0e8eda2056f8f73e4",
       "size": 1280804
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/disintegration_beam_RAY_01.webm",
+      "sha": "4055161817fb11c934c3c8001ef8d35f71111dcb",
+      "size": 14245174
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/disintegration_beam_RAY_02.webm",
+      "sha": "edeffd527888c2071674b4fa8e6a0565e3c29845",
+      "size": 688365
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/disintegration_bomb_CIRCLE_01.webm",
+      "sha": "d543e8fae1e76d3aa05c9100507b73b921bde7f2",
+      "size": 821894
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/energy_ball_CIRCLE_02.webm",
+      "sha": "79532c24f77fe63c14ee70bd114d5b57519862da",
+      "size": 8947603
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/energy_ball_CIRCLE_03.webm",
+      "sha": "d056b2e012328f347c4b08cc2914792f556996b2",
+      "size": 21991253
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/energy_ball_CIRCLE_04.webm",
+      "sha": "8959e60fb02fd1a6bb6bd9ea0e77e5b9657a7176",
+      "size": 2958999
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/energy_ball_CIRCLE_05.webm",
+      "sha": "efd967f4c6766c4ab9c50d6da7b32815b5440720",
+      "size": 3698014
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/energy_beam_purple_03.webm",
+      "sha": "8e7b82fddf6ef5a247702f25bf0fb7dc03b93ee2",
+      "size": 1173467
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/energy_beam_RAY_01.webm",
+      "sha": "a57c4314b521158cfebd624aded66e1566a30343",
+      "size": 303545
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/energy_beam_RAY_02.webm",
+      "sha": "e81961b0ae2c0ea3aa3f5495e2a94468c52f5cde",
+      "size": 1881606
     },
     {
       "library": "classic",
