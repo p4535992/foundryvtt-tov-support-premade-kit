@@ -7214,6 +7214,192 @@
     },
     {
       "library": "classic",
+      "path": "spell-effects/lightning/lightning_rainbowRAY_01.webm",
+      "sha": "7a82d84b2e8a022e37260caafc3ec8ba24a036cd",
+      "size": 8826735
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/lightning/lightning_red_RAY_01.webm",
+      "sha": "eb1791d05fc3d09ffacd2007239ae92fd0034a2d",
+      "size": 4660113
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/lightning/lightning_red_RECTANGLE_01.webm",
+      "sha": "3692cb35066d42083699bb16e538afb8ac97ab55",
+      "size": 11826181
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/lightning/lightning_slam_RAY_01.webm",
+      "sha": "96194d92758c1e80698a940c073cab5ea02c0a87",
+      "size": 1063017
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/lightning/lightning_yellow_RAY_01.webm",
+      "sha": "ca6be2ac0ae5c0c251e74cda8938712236e89521",
+      "size": 4113717
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/lightning/lightning_yellow_RECTANGLE_01.webm",
+      "sha": "37ea21ee8b36aa7b6bb1e93bec4529ee90b9020d",
+      "size": 10737727
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/magic/explosion_CIRCLE_01.webm",
+      "sha": "a1f8d8b878bf8c9a08d028fc5db5031ac009b8ba",
+      "size": 511563
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/magic/magic_arrow_RAY_01.webm",
+      "sha": "8d2b7eb8a0f3e03556c2daac959b1601d545b720",
+      "size": 1222752
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/magic/magic_arrow_RAY_02.webm",
+      "sha": "8f7d2d8cee898b51eea94b678b61435dbfe2a307",
+      "size": 1241098
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/magic/magic_arrow_RAY_03.webm",
+      "sha": "0e163c31a08bc4b52156c92990f9433843f68e48",
+      "size": 1255400
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/magic/magic_arrow_RAY_04.webm",
+      "sha": "db48110249414ed2a39214c5d236b3694376511b",
+      "size": 1266434
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/magic/magic_arrow_RAY_05.webm",
+      "sha": "436d1580c7c648439fca5b9d3da25f7d764eb559",
+      "size": 1217130
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/magic/magic_arrow_RAY_06.webm",
+      "sha": "3857b57aa86cdf24b9d5fd7c7ebe074d61c0e252",
+      "size": 813292
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/magic/magic_ball_CIRCLE_01.webm",
+      "sha": "58554d320d0a4814102e225578482546c3128596",
+      "size": 13030881
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/magic/magic_ball_CIRCLE_02.webm",
+      "sha": "53d55709fc396b47596a2e1aa4a921f8419b909f",
+      "size": 4935191
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/magic/magic_ball_CIRCLE_03.webm",
+      "sha": "30c915b4e410244c3bf13edfdf0873fad3245d49",
+      "size": 3392894
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/magic/magic_ball_CIRCLE_04.webm",
+      "sha": "32038dd35117505d1b2e69d9289c18bbd5269636",
+      "size": 2087975
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/magic/magic_ball_CIRCLE_05.webm",
+      "sha": "32083a79823618891472765e5c1b990c4b45cd91",
+      "size": 2198325
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/magic/magic_ball_CIRCLE_06.webm",
+      "sha": "dd756a5bd78c3aa392b4c0bd311b9bef005470a2",
+      "size": 1812499
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/magic/magic_ball_CIRCLE_07.webm",
+      "sha": "6e26d12308a0965a268b02a2bde1b4b6819f3a46",
+      "size": 1827210
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/magic/magic_ball_CIRCLE_08.webm",
+      "sha": "06fde7a475288f3855648999f36b5e4baa591129",
+      "size": 1745186
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/magic/magic_ball_CIRCLE_09.webm",
+      "sha": "a55eaadfd92a4f791561574c683acd73be177c0d",
+      "size": 1784587
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/magic/magic_ball_CIRCLE_10.webm",
+      "sha": "cf5c261dddf95197e0c541730383849ea32ea6dd",
+      "size": 651473
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/magic/magic_beam_RAY_01.webm",
+      "sha": "aa2a37c64c120f10019065138d31df1a03a1df90",
+      "size": 5024702
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/magic/magic_beam_RAY_02.webm",
+      "sha": "763fed6b50f5ead308d54204ae461c91571d611b",
+      "size": 745169
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/magic/magic_beam_RAY_03.webm",
+      "sha": "f9d286058d0a13cf8d27b5685a9179d88c7a4aba",
+      "size": 1574426
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/magic/magic_beam_RAY_04.webm",
+      "sha": "3544aa1317a1d16fdb6670b9058a8d3e95411297",
+      "size": 3182085
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/magic/magic_beam_RAY_05.webm",
+      "sha": "3471debd7ac4d77417d1b9f215a46e50a596608d",
+      "size": 7491481
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/magic/magic_beam_RAY_06.webm",
+      "sha": "827e0458cb28671615adf755b9f3ff66726c0912",
+      "size": 2180716
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/magic/magic_blast_RAY_01.webm",
+      "sha": "67d9a32e24e2b555491ed48c903774b060bd69e7",
+      "size": 631334
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/magic/magic_blast_RAY_02.webm",
+      "sha": "0755c57bff6568e8a3d1fad21ff45ca788785e2f",
+      "size": 790292
+    },
+    {
+      "library": "classic",
       "path": "spell-effects/magic/magic_explosion_CIRCLE_01.webm",
       "sha": "6408d54927ee62dd818481ce4594c0bba753cedb",
       "size": 409962
