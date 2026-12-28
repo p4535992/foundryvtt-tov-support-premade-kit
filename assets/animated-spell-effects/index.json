@@ -5750,9 +5750,255 @@
     },
     {
       "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_055_800x800.webm",
+      "sha": "5bcdb8f1e9d473cb598f9f7bf2d2075c8721a69c",
+      "size": 140645
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_057_800x800.webm",
+      "sha": "b41fad6355322a2b4c2612bc232b4fb33ea6d72b",
+      "size": 44229
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_059_800x800.webm",
+      "sha": "beeb746e0bc6c11ef336f367b565f4d187c2161b",
+      "size": 158176
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_061_800x800.webm",
+      "sha": "475f45d2318b70098c240c9afff6b0593e8f8f75",
+      "size": 232936
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_063_800x800.webm",
+      "sha": "fec9ccf302ea6a46360df28cd7299e480a35434f",
+      "size": 99918
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_065_800x800.webm",
+      "sha": "246eff0af9b6e4f15b984ee6c4af72b3b14aa970",
+      "size": 66920
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_067_800x800.webm",
+      "sha": "bbddc9da26feb238a7126629c7472c0911de795e",
+      "size": 284202
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_069_800x800.webm",
+      "sha": "2a08a7cda2339f84789aaea7e9efd19627341144",
+      "size": 114772
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_071_800x800.webm",
+      "sha": "865cac2cc49b40f120891d6261ddeba1eed3b0c2",
+      "size": 73705
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_073_800x800.webm",
+      "sha": "e5895193e99095cedcec1f70969c0b7ab2802203",
+      "size": 154501
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_075_800x800.webm",
+      "sha": "21ab120cb5e4e0233f7f2a3159739055be8415e7",
+      "size": 101390
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_077_800x800.webm",
+      "sha": "ddc62d721996676bfa9ea6ce5e84f67cb42d18e4",
+      "size": 82031
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_079_800x800.webm",
+      "sha": "fd539dfb320096827d02630926952ca71c6023f1",
+      "size": 125009
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_081_800x800.webm",
+      "sha": "320eee3bf221412d31f20229dfb212c161bb5e34",
+      "size": 209414
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_083_800x800.webm",
+      "sha": "9d9cdbeadb9f2479c3c2a9b2a077b88d1e9e794c",
+      "size": 171188
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_085_800x800.webm",
+      "sha": "f30f0ab833184d3016953cb0f4d3ae26641ab591",
+      "size": 232163
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_087_800x800.webm",
+      "sha": "e64fccd7da763790384e0de42b794407a3f64372",
+      "size": 172625
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_089_800x800.webm",
+      "sha": "d93d68c23153e803bf8cb3352ed1f884421230db",
+      "size": 128434
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_091_800x800.webm",
+      "sha": "7c1632ca772c7d52c45aa4622ce57598c8c26e7a",
+      "size": 79773
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_093_800x800.webm",
+      "sha": "87efdcd32943072d91b52dce2b706fa3f7f8aa53",
+      "size": 143055
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_095_800x800.webm",
+      "sha": "e0a15b5e8f7cc1f46417db21cdacfd5af842da71",
+      "size": 90032
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_097_800x800.webm",
+      "sha": "7010e2686818dfcdfc3559af05cc19ac2264fe0a",
+      "size": 139517
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_099_800x800.webm",
+      "sha": "54567fc831d28b9f9a32d779712f9a4862857813",
+      "size": 139325
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_101_800x800.webm",
+      "sha": "8f2712498e48803ecbf21e7a599e60b5a3eafbb5",
+      "size": 49841
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_103_800x800.webm",
+      "sha": "1bf31c8e8d648339bab77cad60578a7860165b14",
+      "size": 59133
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_105_800x800.webm",
+      "sha": "e3c750ea02420588bd35fcd2e99b5c0168d1723c",
+      "size": 66832
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_107_800x800.webm",
+      "sha": "fd0d1312a648ac3912bb8ae05a977fcceed4585b",
+      "size": 34157
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_109_800x800.webm",
+      "sha": "9c7f1daeaa53270913fae418c0f8b6f44ce4432a",
+      "size": 70329
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_111_800x800.webm",
+      "sha": "29ef35ad56cadd94b4e895a46bf39eadf5b7eb65",
+      "size": 107969
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_113_800x800.webm",
+      "sha": "264046e57341a5a4e4fdb1a19dbf2165fc01e7ca",
+      "size": 47881
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_115_800x800.webm",
+      "sha": "5e0ab0e7571ac9789a57e0326bd72b2bc9b97714",
+      "size": 184728
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_117_800x800.webm",
+      "sha": "8d491f0df8a66c45b5924878859cb7fbb23185ba",
+      "size": 107324
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_119_800x800.webm",
+      "sha": "4f6f2a097125029780968160c604a61e35a37788",
+      "size": 52431
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_121_800x800.webm",
+      "sha": "a25db909c5371495c1f6a1ff867a3d0e64d6578f",
+      "size": 59870
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/water_ball_CIRCLE_01.webm",
+      "sha": "a27eec67d0fa22eb281170622c2bd372a6a95c36",
+      "size": 269703
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/water_blast_RAY_01.webm",
+      "sha": "d4f1c7c1bb86eb3702b7fafeaa6c9dbc2eeb1ca3",
+      "size": 133139
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/water_blast_RAY_02.webm",
+      "sha": "6b2efaea6e1a38470421f9d968814d36fde8dc94",
+      "size": 88301
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/water_impact_SQUARE_01.webm",
+      "sha": "c73e1b4e9e2556b477fe75215c2e406bea15c44b",
+      "size": 64492
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/water_splash_SQUARE_01.webm",
+      "sha": "81792fd4bb0bff928b57fe24b0460bccee0cbd3f",
+      "size": 248681
+    },
+    {
+      "library": "cartoon",
       "path": "spell-effects/cartoon/water/water_splash_SQUARE_02.webm",
       "sha": "5074cd07d81a7920bccaf8ca10216a83ef9a78c1",
       "size": 36033
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/water_wall_RECTANGLE_01.webm",
+      "sha": "63ae8bb06bf5a5c8fe052a05bcc1165a8329f368",
+      "size": 253073
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/water-splash_RECTANGLE_01.webm",
+      "sha": "6bfd9ecf9d0e5ad4c75db2f3b0a5f5cae935269a",
+      "size": 111262
     },
     {
       "library": "classic",
