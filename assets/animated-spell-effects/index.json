@@ -1736,6 +1736,120 @@
     },
     {
       "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/shocking_grasp_purple_5ft.webm",
+      "sha": "07d177b008b54fca1e96720419a3ea4117a3c020",
+      "size": 88369
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/shocking_grasp_red_5ft.webm",
+      "sha": "b374b429283e3f34cdd1a806127761874adedc37",
+      "size": 83859
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/shocking_grasp_yellow_5ft.webm",
+      "sha": "54f63b19d9ac338510f06381e2f504f46676033f",
+      "size": 92913
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/conditions/condition_blinded_800x800.webm",
+      "sha": "f07c0123f6e40a7a7361b5e843c8eb1df84499cc",
+      "size": 2321098
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/conditions/condition_charmed_800x800.webm",
+      "sha": "9ad87dd82b1c08823ac3b64a3051838f5cdaaf37",
+      "size": 2505162
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/conditions/condition_concentrating_800x800.webm",
+      "sha": "abda44012e365e1cdc4ca47973ba2c9df639d65d",
+      "size": 3664518
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/conditions/condition_deafened_800x800.webm",
+      "sha": "dfba7f9801a07974e317f1d7e490fba699d90562",
+      "size": 2579472
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/conditions/condition_exhaustion_800x800.webm",
+      "sha": "9722abcb9d0c797300b7fab1fecf5292c7bc5b71",
+      "size": 3138936
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/conditions/condition_frightened_800x800.webm",
+      "sha": "f230fe3fbe3ff90c4ddcee194caf4957ceb559d3",
+      "size": 3125028
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/conditions/condition_grappled_800x800.webm",
+      "sha": "56828fcc148de787fde4803f46026b38eb31acbc",
+      "size": 2576238
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/conditions/condition_incapacitated_800x800.webm",
+      "sha": "585ec6fbd4c0b3befb39c42915c7d2c171c039d8",
+      "size": 3541255
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/conditions/condition_invisible_800x800.webm",
+      "sha": "4d546ab1326a7a1f5b3aaf7b7bb619111e41bec3",
+      "size": 2552694
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/conditions/condition_paralyzed_800x800.webm",
+      "sha": "729e7238c54c1782c428891a3448821a42dc0e05",
+      "size": 2693865
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/conditions/condition_petrified_800x800.webm",
+      "sha": "8ab4ce10635ca366094e226ca6af43513471230d",
+      "size": 2669547
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/conditions/condition_poisoned_800x800.webm",
+      "sha": "a4b9a701736320d4c3bbd808a77a11f25f8fd9f0",
+      "size": 2456175
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/conditions/condition_prone_800x800.webm",
+      "sha": "c5446807edfb3c036444d98d8a49f64b66b4699b",
+      "size": 1910401
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/conditions/condition_restrained_800x800.webm",
+      "sha": "4e2062ad8d095b3a0116c8409c9d55b33783eb44",
+      "size": 2994508
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/conditions/condition_stunned_800x800.webm",
+      "sha": "ff445afe19e5f195dac971cfe5466260629cdd01",
+      "size": 2404326
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/conditions/condition_unconcious_800x800.webm",
+      "sha": "0af6cfc9c5760a57739052c3e9641cd7797fa30b",
+      "size": 2906437
+    },
+    {
+      "library": "cartoon",
       "path": "spell-effects/cartoon/earth/debris_01_800x800.webm",
       "sha": "0a3bba430468d30ed141bc6d0537cb5ae7ecddb6",
       "size": 82739
@@ -1811,6 +1925,492 @@
       "path": "spell-effects/cartoon/earth/plant_growing_SQUARE_02.webm",
       "sha": "5b4a4723a21a7643d27e9cf8bb9c80c21b6d94b7",
       "size": 214372
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electric_ball_CIRCLE_01.webm",
+      "sha": "85212bf5c191f84b6f6872c6b28f4ef0207775b6",
+      "size": 195931
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electric_ball_CIRCLE_03.webm",
+      "sha": "d905aee4589f96b835bb1500f7961bfa93acd293",
+      "size": 116526
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electric_ball_CIRCLE_04.webm",
+      "sha": "b55149bd223a2e1377b5a15525806ba261e94313",
+      "size": 119509
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electric_ball_CIRCLE_05.webm",
+      "sha": "08d77cfde62cfabcc69b8bb02beb36f049f59559",
+      "size": 126985
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electric_ball_CIRCLE_06.webm",
+      "sha": "72057563cd56ee320278cc203798dfb549a2a7e8",
+      "size": 153555
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electric_ball_CIRCLE_07.webm",
+      "sha": "fbd93462086e79c2ff3bd841e11e0c206d6d9f76",
+      "size": 94129
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electric_ball_CIRCLE_08.webm",
+      "sha": "c850ada27b3d1dccb4ffcb00676ffc1d20777725",
+      "size": 89647
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electric_blast_01.webm",
+      "sha": "f5b8ad592aab9cf4b54b2a43bfdb7f786eed0f3d",
+      "size": 276054
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electric_blast_RECTANGLE_02.webm",
+      "sha": "fa365433124b46bcba82c7b658e27ec95de65e59",
+      "size": 151929
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electric_discharge_CIRCLE_07.webm",
+      "sha": "b47037655e63e8ac2e24c29b4d71b34d197e0aa3",
+      "size": 220866
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electric_discharge_RECTANGLE_02.webm",
+      "sha": "0c1c884f7466e11dd3f4757171b2032403da53ad",
+      "size": 154105
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electric_discharge_RECTANGLE_04.webm",
+      "sha": "1c87756f78dbb25f40a170679ea8533d95b8e4be",
+      "size": 323141
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electric_discharge_RECTANGLE_05.webm",
+      "sha": "5cab5a1046e286da496df89e345de71926d29145",
+      "size": 370076
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electric_discharge_SQUARE_06.webm",
+      "sha": "4697a331d0801b31ca93a13b9ce2673035170434",
+      "size": 421972
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electric_disharge_CIRCLE_01.webm",
+      "sha": "22d1e2dbc051a7bbc677857bdf3f8599e464169d",
+      "size": 184108
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electric_disharge_CIRCLE_03.webm",
+      "sha": "bff6fe4e8a17facd40d29ad4b664b5dbfa253692",
+      "size": 126042
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electric_dishcarge_CIRCLE_09.webm",
+      "sha": "338b59ac991184164a33d4ae95f0931d982f8ac4",
+      "size": 344687
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electric_dishcarge_SQUARE_08.webm",
+      "sha": "d86c230d934fd7ccf769391df3f77fe82ccc32ed",
+      "size": 226033
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electric_dishcarge_SQUARE_09.webm",
+      "sha": "49329322cc92da1de4e187174c2f0713392ab6f4",
+      "size": 247274
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electric_fire_explosion_CIRCLE_01.webm",
+      "sha": "531088416a67870b7b2bab312ac1dc237f84dec6",
+      "size": 346393
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electric_fire_explosion_CIRCLE_02.webm",
+      "sha": "79e3175efe5973b2cc5f0c6ab96dcdace36c3eab",
+      "size": 316354
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electric_shockwave_blue_CIRCLE.webm",
+      "sha": "e9793ba9813fdae9364263272e34e24fd55a1028",
+      "size": 139184
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electric_shockwave_green_CIRCLE.webm",
+      "sha": "8bd4b89ebd26b4e1cae61880adbf6e8fdc8d23da",
+      "size": 138432
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electric_shockwave_purple_CIRCLE.webm",
+      "sha": "93a9cae336c078aeb9c27148464051c186d7c6d8",
+      "size": 148121
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electric_shockwave_red_CIRCLE.webm",
+      "sha": "e4717e923d54b01a67dd9c9bc51c85057fc21998",
+      "size": 137687
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electric_shockwave_yellow_CIRCLE.webm",
+      "sha": "df590b95c9c0f82d20b7275799f73be93f316e2a",
+      "size": 152981
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electric_wave_SQUARE_01.webm",
+      "sha": "d2aa8f656d3e663c61415e4e378ad01faa526cee",
+      "size": 215599
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electric_wheel_loop_RECTANGLE.webm",
+      "sha": "0c9ca0d1986b55944387fb63bf734f811a8f8333",
+      "size": 1937814
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electric_wifi_SQUARE_01.webm",
+      "sha": "a989bcd1b97e0188b7782203d88fb67a8c76390f",
+      "size": 252709
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electric_wifi_SQUARE_02.webm",
+      "sha": "56da749b1a9cfe5b91b293c13ef6305e1f670dcd",
+      "size": 224984
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electricity_01_800x800.webm",
+      "sha": "9491a7457c6b0dcbea369c781f0a5a83e913d026",
+      "size": 157975
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electricity_02_800x800.webm",
+      "sha": "74a3ec46ae7f1c0e8f357afbb54b3b4ed26d76f2",
+      "size": 93409
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electricity_03_800x800.webm",
+      "sha": "a7659a53e4b59fe1f1b4aa60c507df4614b29783",
+      "size": 59492
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electricity_04_800x800.webm",
+      "sha": "c0c7d9ee28a78ec417b8b4c91a20827bd926afb8",
+      "size": 87840
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electricity_05_800x800.webm",
+      "sha": "7b9b65608972e4fd8afa9ea3855c58c987407152",
+      "size": 62465
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electricity_06_800x800.webm",
+      "sha": "38160114cb739f7e47350a13d2586afde570d382",
+      "size": 67573
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electricity_07_800x800.webm",
+      "sha": "6bf050b89d036db74ccdc60d5d99313e0fa44eb6",
+      "size": 173930
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electricity_08_800x800.webm",
+      "sha": "5f4bfcf2b6d38647ff1238fa34e32287f85c0468",
+      "size": 179164
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electricity_09_800x800.webm",
+      "sha": "174b848140d6225d7c0f53f0307ab2d401f29a22",
+      "size": 122220
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electricity_10_800x800.webm",
+      "sha": "9b55dac5cb6fd456bb0b5fe307685ea141afa793",
+      "size": 845099
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electricity_15_800x800.webm",
+      "sha": "4063ef2a8135b748b086c95035ee42930509eabe",
+      "size": 220061
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electricity_16_800x800.webm",
+      "sha": "b1314c675af5939d1c1ac5c52006a67cbc6cde29",
+      "size": 111682
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electricity_17_800x800.webm",
+      "sha": "3bbcbe34a5620498e70d1e6887d8e15c59f8ec2f",
+      "size": 174073
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electricity_18_800x800.webm",
+      "sha": "18e06b67c0b249b3e2fe47ee20f9471cfa3adff0",
+      "size": 278087
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electricity_19_800x800.webm",
+      "sha": "62e69f530a42aa6b2fbafff9af5f75417bc476ef",
+      "size": 426148
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electricity_20_800x800.webm",
+      "sha": "e896640bddcd1d346ab57dfb3f7ff938f57a93b6",
+      "size": 171537
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electricity_21_800x800.webm",
+      "sha": "92b63961bd09d14625d5f484389eacbe91ac8b9d",
+      "size": 176770
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electricity_22_800x800.webm",
+      "sha": "399c01db2fb51758a3ac628a40ca80c181484388",
+      "size": 160336
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electricity_23_800x800.webm",
+      "sha": "a90012b0cb8d21c72a3f7ecf06dd5527f2227945",
+      "size": 231701
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electricity_24_800x800.webm",
+      "sha": "6298269728c6c0d551712b3b0d31417b80800c0b",
+      "size": 107994
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electricity_25_800x800.webm",
+      "sha": "01a2d47a1eb18affa8bc667ef151917780ac38cd",
+      "size": 205537
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electricity_26_800x800.webm",
+      "sha": "579c85b3010c9a42b327abc80633faacf3bc4b34",
+      "size": 282530
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electricity_27_800x800.webm",
+      "sha": "eae05efce719d01d1bc0c705a2a082ae40be6001",
+      "size": 139294
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electricity_28_800x800.webm",
+      "sha": "91be82e69cbdda9c45411b029985e630fea73d09",
+      "size": 212541
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electricity_29_800x800.webm",
+      "sha": "505e6c456433e3feefac976b73928d87d8ad29aa",
+      "size": 104793
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electricity_30_800x800.webm",
+      "sha": "3f22dffca503c062fd722b6b0af20b4a5a683702",
+      "size": 191004
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electricity_31_800x800.webm",
+      "sha": "a060c701f202b86387ade5f92d26c86301f6e84c",
+      "size": 111082
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electricity_32_800x800.webm",
+      "sha": "65e484a5ecda13ae3788194030f262309b161d19",
+      "size": 149363
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electricity_33_800x800.webm",
+      "sha": "37ab72774dd9a87ea593e07f2ae35fc6fe5b183a",
+      "size": 261609
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electricity_34_800x800.webm",
+      "sha": "8cd1b1715f72f846a97353b414ddca215fa991f9",
+      "size": 74098
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electricity_35_800x800.webm",
+      "sha": "5ff216893550a507053fb09e3529ca47a3b53ead",
+      "size": 211309
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electricity_36_800x800.webm",
+      "sha": "82e25eacdaa9a0334df288cdbf7a48eb6a9a65ac",
+      "size": 172379
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electricity_37_800x800.webm",
+      "sha": "424ef3b3a191912973621829ac834b5a6c78d94e",
+      "size": 397316
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electricity_blast_CIRCLE.webm",
+      "sha": "6e3e6524bd5b6450e93718f49dd475a12ef2f02a",
+      "size": 1018367
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electricity_pulse_CIRCLE_01.webm",
+      "sha": "151a1a2ffed6211e4e50985b402775d28942e3ea",
+      "size": 296184
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electrivity_blast_CIRCLE.webm",
+      "sha": "330ae23e268b87eafb5055cea11d960735151c0a",
+      "size": 336899
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/electrivity_triangle_CONE_01.webm",
+      "sha": "8d9b36e64c97c62ef2ff314c3a7f7d24fc4bf04d",
+      "size": 245318
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/lightning_blast_01_r2l.webm",
+      "sha": "e56346faf55ee196bf002ff624f6dc95e323f9da",
+      "size": 199154
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/lightning_blast_RAY_02.webm",
+      "sha": "78ff93268230d5cf44ef8c11fc36a4800821af40",
+      "size": 443971
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/lightning_blast_RECTANGLE_01.webm",
+      "sha": "00acb8c23ededa0455e6ebab1818da0e5fb4e418",
+      "size": 203567
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/lightning_bolt_RECTANGLE_01.webm",
+      "sha": "9476258da3f44fef8d1d2901b6f24d42bc144807",
+      "size": 116414
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/lightning_bolt_RECTANGLE_02.webm",
+      "sha": "49800c90284ba56918ace8900ee3d56b0cbcc647",
+      "size": 112083
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/lightning_bolt_RECTANGLE_03.webm",
+      "sha": "d5c7ffc01cda7a1357d3c4350fb7ed0ffb334fad",
+      "size": 120907
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/lightning_bolt_RECTANGLE_04.webm",
+      "sha": "f0d85750dc4812117beec768e5f70af56765943d",
+      "size": 133195
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/lightning_bolt_RECTANGLE_05.webm",
+      "sha": "30641ce155aaf9f6c527eefd647f5df8cad9013e",
+      "size": 121975
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/lightning_bolt_RECTANGLE_06.webm",
+      "sha": "341597fb2125ebc2afda494927e30ffc4f5760d1",
+      "size": 179316
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/lightning_bolt_RECTANGLE_07.webm",
+      "sha": "d24acea90d52681a24196e0f7d6ecea6acd02b22",
+      "size": 165164
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/lightning_breath_CONE_01.webm",
+      "sha": "bdb569dc229c5334ef33d83ce1156ac4f274823b",
+      "size": 177342
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/lightning_chaotic_curves_RECTANGLE_01.webm",
+      "sha": "1563b4abe84a53817b65cd9b528927d7f84350d4",
+      "size": 75916
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/electricity/ring_CIRCLE_01.webm",
+      "sha": "912165371d8d14bc53a4687cd832ed1c98a977e3",
+      "size": 244162
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_01_800x800.webm",
+      "sha": "13fa17378004e646a47825d529ff4bad6ae2596c",
+      "size": 134428
     },
     {
       "library": "cartoon",
