@@ -7862,6 +7862,174 @@
     },
     {
       "library": "classic",
+      "path": "spell-effects/misc/hand_yellow_SQUARE_05.webm",
+      "sha": "ac2715447f14ef9cbbe26deb589b7228f5a903dd",
+      "size": 2252530
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/misc/healing_SQUARE_01.webm",
+      "sha": "b126e748710605dcb3a683fe6dd6791db4cf9206",
+      "size": 3244934
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/misc/lathander_symbol_CIRCLE_01.webm",
+      "sha": "4865b1ce169bcb916322e8400f42374b8e38c5a7",
+      "size": 424345
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/misc/middlefinger_SQUARE_01.webm",
+      "sha": "d11c8612dc1f5bb959948a40ef64f21928b48b16",
+      "size": 1821541
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/misc/pentagram_blue_CIRCLE_01.webm",
+      "sha": "53e7e564307508f2decfa6111e4410885427f3c8",
+      "size": 3581795
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/misc/pentagram_green_CIRCLE_01.webm",
+      "sha": "60aee567f146d374f97bf3abfaa33e36428c1cd2",
+      "size": 4131863
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/misc/pentagram_purple_CIRCLE_01.webm",
+      "sha": "b27398630b7b316a5f50ffe9187abcc19c09d4e3",
+      "size": 3750930
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/misc/pentagram_red_CIRCLE_01.webm",
+      "sha": "5eafc37dff16d7327981024e5cab54e851128627",
+      "size": 4283144
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/misc/pentagram_yellow_CIRCLE_01.webm",
+      "sha": "5dbcfbab0926fc10fbebb1427b49c0ca0d44aa54",
+      "size": 4336688
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/misc/runes_CIRCLE_01.webm",
+      "sha": "2c775e85ce833c642d29b7035d1ceeb7d6679194",
+      "size": 21675701
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/misc/runes_CIRCLE_02.webm",
+      "sha": "984a9a1d2dc52f065d9213f4196fcb8ce4a10fc9",
+      "size": 1462517
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/misc/runes_CIRCLE_03.webm",
+      "sha": "e2a6c072656cf79fabc069b12ee7534a752612a6",
+      "size": 1644615
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/misc/runes_CIRCLE_04.webm",
+      "sha": "53ea5bcf17ca12e244eda8e220710f9b7f07539b",
+      "size": 1608859
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/misc/runes_CIRCLE_05.webm",
+      "sha": "5c37ab9039647a9cbfec70d8f7202bde550057a2",
+      "size": 1313936
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/misc/runes_CIRCLE_06.webm",
+      "sha": "585af5d743bde1d1594cd7fb63fb94de1d6b36cd",
+      "size": 14819345
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/misc/runes_four_CIRCLE_01.webm",
+      "sha": "d9e5d4632e77cfcf11d42347b76d9b9aa17be321",
+      "size": 762390
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/misc/runes_four_CIRCLE_02.webm",
+      "sha": "4a45949537983db1702769578c52a538db98836a",
+      "size": 724021
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/misc/runes_wild_blue_CIRCLE_01.webm",
+      "sha": "9100dcb48b6c6a7828af5ff9a79d4763a9259f2d",
+      "size": 574772
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/misc/runes_wild_green_CIRCLE_02.webm",
+      "sha": "650e6dff6a00744146bbcaf868fb3ccd70f94e75",
+      "size": 522850
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/misc/runes_wild_purple_CIRCLE_03.webm",
+      "sha": "b43c9ab9d3f4982d43e6ed463899e58fb1f1356a",
+      "size": 606783
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/misc/runes_wild_red_CIRCLE_04.webm",
+      "sha": "1e1ce06ecc6ee10c3f7d0a8b04221791921f8df5",
+      "size": 604964
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/misc/runes_wild_yellow_CIRCLE_05.webm",
+      "sha": "ced12100c87519a93d9c0d2b035c14ce572e6069",
+      "size": 495751
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/misc/runes_zap_blue_CIRCLE_01.webm",
+      "sha": "08e8d7fd215c0fed2657ce9da7457cc6e1fdda41",
+      "size": 1158680
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/misc/runes_zap_green_CIRCLE_02.webm",
+      "sha": "8cb811d8bd212c9f7c8cd8eefcc169a71a62b096",
+      "size": 1207153
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/misc/runes_zap_purple_CIRCLE_03.webm",
+      "sha": "24059b17336ad3a4df2a86d7a8cd15b914af0cdd",
+      "size": 1070247
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/misc/runes_zap_red_CIRCLE_04.webm",
+      "sha": "f5d0a4594c8395f382cfbe99873f1d52c81052d9",
+      "size": 1107998
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/misc/runes_zap_yellow_CIRCLE_05.webm",
+      "sha": "5be74d5e431083ae73052b61c1b4783548f40e8a",
+      "size": 1111602
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/misc/skull_blast_CIRCLE_01.webm",
+      "sha": "cbc260d47f72aad456ea923672db1edb81cb7302",
+      "size": 280168
+    },
+    {
+      "library": "classic",
       "path": "spell-effects/misc/skull_blast_CIRCLE_02.webm",
       "sha": "45c409b56fbf57a7eac1d5bf1b7276789f710cc8",
       "size": 265371
@@ -7874,9 +8042,27 @@
     },
     {
       "library": "classic",
+      "path": "spell-effects/misc/skull_blast_CIRCLE_04.webm",
+      "sha": "7613b4c5094b8131479ffc0ec5fe6f15f858b1ad",
+      "size": 356548
+    },
+    {
+      "library": "classic",
       "path": "spell-effects/misc/skull_blast_CIRCLE_05.webm",
       "sha": "37f49af8dd2accd399dba441eb7a4421de23fbe0",
       "size": 258430
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/misc/smoke_vortex_CIRCLE_01.webm",
+      "sha": "cbc5b06e422048f177ff9c6e8e0d5321693521f6",
+      "size": 914692
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/misc/sprig_SQUARE_01.webm",
+      "sha": "5bb9c6a1ebf8b06306a48ef6eeeb30bceda162ff",
+      "size": 12585789
     },
     {
       "library": "classic",
