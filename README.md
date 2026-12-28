@@ -21,9 +21,9 @@ No actor or item documents are modified by the starter.
 | [Black Flag Roleplaying](https://foundryvtt.com/packages/black-flag) | System ID `black-flag` |
 | Required Foundry modules | None |
 
-The manifest targets Foundry V14. A compatible released Black Flag system
-version and a live Foundry world have not been independently tested. No
-specific Black Flag system version is claimed to be supported yet.
+The manifest targets Foundry V14. Black Flag 3.0.079 declares Foundry 14.359+
+compatibility in the official catalog. No system version has been tested by
+this kit in a live world yet.
 
 ## Optional system-independent modules
 
@@ -33,13 +33,20 @@ specific Black Flag system version is claimed to be supported yet.
 | [Token Magic FX](https://foundryvtt.com/packages/tokenmagic) | Candidate for token effects; detection only |
 | [DFreds Convenient Effects](https://foundryvtt.com/packages/dfreds-convenient-effects) | Optional custom active effects; detection only, live compatibility not tested |
 | Jules & Ben's Animated Assets ([Free](https://foundryvtt.com/packages/JB2A_DnD5e), [Patreon and documentation](https://jb2a.com/)) | Optional media provider; detection only |
-| [Boss Loot / BLFX](https://foundryvtt.com/creators/boss-loot/) | Optional media provider; detection only |
+| [Boss Loot / BLFX](https://foundryvtt.com/creators/boss-loot/) ([Free](https://foundryvtt.com/packages/boss-loot-assets-free)) | Optional media provider; detection only; Black Flag editor support not established |
 
-The listed tools are optional. No provider-specific game logic or
-compatibility with Black Flag is assumed. DFreds' pre-built D&D5e and SW5e
-sets are not assumed compatible with Black Flag; only custom effects are a
-candidate for future integration. The kit does not require CAT,
-CPR, Midi-QOL, DAE or any other D&D5e automation engine.
+The manifest recommends Sequencer, DFreds, Token Magic FX, JB2A Free
+(`JB2A_DnD5e`) and BLFX Free (`boss-loot-assets-free`). All are optional;
+paid media variants are diagnostic alternatives. No provider-specific game
+logic or Black Flag editor compatibility is assumed. The latest BLFX release
+manifest was not available for direct inspection. DFreds supports custom
+ActiveEffects without DAE; its pre-built D&D5e/SW5e effects are not assumed
+compatible with Black Flag.
+
+CAT 1.0.1 and DAE 14.6.14 explicitly declare `dnd5e` as their supported
+system. DFreds 9.3.5 does not require DAE. Consequently, this kit deliberately
+has no required D&D5e automation modules, and does not recommend DAE for
+Black Flag. Native Foundry ActiveEffects are used instead.
 
 ## Integrated animation libraries
 
@@ -99,6 +106,23 @@ await new Sequence()
 
 The adapter and playback still need testing in a real Black Flag V14 world.
 
+## Shared runtime infrastructure
+
+The two Support Premade Kits use identical `scripts/core/runtime.mjs` and
+`scripts/core/effects.mjs` implementations for module diagnostics, client
+settings, logging, animation hooks and native ActiveEffect operations.
+D&D5e automation descriptors remain separate (shared, 2014, 2024 and generic)
+and run through CAT/Midi-QOL/DAE. ToV uses native Black Flag automations.
+Neither kit automatically creates or removes effects when enabled.
+
+The public API exposes `getStatus().requiredModules` and `effects.find(actor, key)`,
+`effects.create(actor, key, data)`, and `effects.remove(actor, key)`.
+Effect data must match the target system. Writes require actor ownership; the
+helper tags created effects with this kit's flag and removes only matching
+owned effects. Sequential repeated creation with the same key returns the
+existing effect; concurrent requests are not deduplicated. DFreds and the
+other optional modules are detected but their APIs are not called yet.
+
 ## Project layout
 
 ```text
@@ -108,6 +132,7 @@ scripts/
   constants.mjs              Module and system identity
   module.mjs                 Native Foundry lifecycle
   settings.mjs               Debug settings
+  core/                      Shared runtime, hooks, diagnostics and native effects
   animations/                Local catalog and Sequencer adapter
   integrations/              Generic optional module detection
   automations/               Empty native Black Flag automation registry

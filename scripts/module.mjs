@@ -1,4 +1,6 @@
-import {MODULE_ID, SYSTEM_ID} from './constants.mjs';
+import {MODULE_ID, SYSTEM_ID, REQUIRED_MODULE_IDS} from './constants.mjs';
+import {getDependencyStatus, registerAnimationHooks} from './core/runtime.mjs';
+import {effects} from './core/effects.mjs';
 import {registerSettings, debug} from './settings.mjs';
 import {getOptionalModuleStatus} from './integrations/optional.mjs';
 import {createAnimationLibrary} from './animations/library.mjs';
@@ -15,6 +17,7 @@ function getStatus() {
         },
         automationCount: automations.length,
         animations: animationLibrary.getStatus(),
+        requiredModules: getDependencyStatus(REQUIRED_MODULE_IDS),
         optionalModules: getOptionalModuleStatus()
     };
 }
@@ -25,17 +28,12 @@ Hooks.once('init', () => {
     game.modules.get(MODULE_ID).api = Object.freeze({
         getStatus,
         getAnimationAssets: animationLibrary.getAssets,
-        getAnimationAssetPath: animationLibrary.getAssetPath
+        getAnimationAssetPath: animationLibrary.getAssetPath,
+        effects
     });
 });
 
-Hooks.once('ready', async () => {
-    if (game.system?.id !== SYSTEM_ID) return;
-    await animationLibrary.load();
-    debug('Local animation library initialized.', getStatus());
-});
-
-Hooks.once('sequencer.ready', async () => {
-    if (game.system?.id !== SYSTEM_ID || !game.modules.get('sequencer')?.active) return;
-    await animationLibrary.registerSequencer();
+registerAnimationHooks(animationLibrary, {
+    isSupported: () => game.system?.id === SYSTEM_ID,
+    onReady: () => debug('Local animation library initialized.', getStatus())
 });

@@ -1,7 +1,7 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {MODULE_ID, MODULE_TITLE, SYSTEM_ID} from '../scripts/constants.mjs';
+import {MODULE_ID, MODULE_TITLE, SYSTEM_ID, REQUIRED_MODULE_IDS} from '../scripts/constants.mjs';
 import {getOptionalModuleStatus} from '../scripts/integrations/optional.mjs';
 
 const manifest = JSON.parse(readFileSync(new URL('../module.json', import.meta.url), 'utf8'));
@@ -15,8 +15,9 @@ test('Black Flag is the only supported system and there are no required module d
     assert.equal(pkg.name, MODULE_ID);
     assert.equal(SYSTEM_ID, 'black-flag');
     assert.deepEqual(manifest.relationships.systems, [{id: SYSTEM_ID, type: 'system'}]);
-    assert.deepEqual(manifest.relationships.requires, []);
-    assert.deepEqual(manifest.relationships.recommends.map(m => m.id), ['sequencer', 'tokenmagic', 'dfreds-convenient-effects']);
+    assert.deepEqual(REQUIRED_MODULE_IDS, []);
+    assert.deepEqual(manifest.relationships.requires.map(mod => mod.id), REQUIRED_MODULE_IDS);
+    assert.deepEqual(manifest.relationships.recommends.map(m => m.id), ['sequencer', 'tokenmagic', 'dfreds-convenient-effects', 'JB2A_DnD5e', 'boss-loot-assets-free']);
 });
 
 test('missing optional media modules are nonfatal', () => {
@@ -51,6 +52,8 @@ test('module initializes using only Black Flag and local assets', async () => {
         await hooks.get('sequencer.ready')();
         assert.equal(ownModule.api.getStatus().system.supported, true);
         assert.equal(ownModule.api.getStatus().automationCount, 0);
+        assert.deepEqual(ownModule.api.getStatus().requiredModules, {});
+        assert.equal(typeof ownModule.api.effects.create, 'function');
         assert.equal(ownModule.api.getStatus().animations.complete, index.complete);
         assert.equal((await ownModule.api.getAnimationAssets()).length, index.entries.length);
         assert.equal(calls.length, 1);

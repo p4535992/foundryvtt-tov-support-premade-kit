@@ -5,7 +5,7 @@ export const OPTIONAL_MODULES = Object.freeze({
     tokenMagicFX: {ids: ['tokenmagic']},
     dfredsConvenientEffects: {ids: ['dfreds-convenient-effects']},
     jb2a: {ids: ['JB2A_DnD5e', 'jb2a_patreon'], title: /\bJB2A\b|Jules\s*(?:&|and)\s*Ben/i},
-    bossLoot: {ids: [], title: /\bBoss\s*Loot\b|\bBLFX\b/i},
+    bossLoot: {ids: ['boss-loot-assets-free', 'boss-loot-assets-premium'], title: /\bBoss\s*Loot\b|\bBLFX\b/i},
     animatedSpellEffectsCartoon: {ids: ['animated-spell-effects-cartoon']},
     animatedSpellEffectsClassic: {ids: ['animated-spell-effects']}
 });
