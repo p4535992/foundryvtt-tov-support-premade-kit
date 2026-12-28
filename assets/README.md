@@ -1,9 +1,9 @@
 # Versioned animation libraries
 
 The files under `animated-spell-effects/` are regular, tracked files, not Git
-submodules, Git LFS pointers or remote URLs. Media are imported incrementally; the current index lists the
-exact committed selection. The full pinned libraries contain 1,221 WebM and
-151 OGG (approximately 1.33 GB); they have not all been imported yet.
+submodules, Git LFS pointers or remote URLs. The complete pinned libraries are
+committed: 1,221 WebM and 151 OGG (1,330,014,938 bytes). The local index
+records all 1,372 assets and has `complete: true`.
 
 `sources.json` records the exact upstream revisions and expected totals.
 `animated-spell-effects/index.json` contains only the present media files and
@@ -11,8 +11,8 @@ their Git blob SHA-1 hashes and sizes. Its `complete` field indicates whether
 all locked media are present. Foundry loads only this local index, never the
 upstream repositories.
 
-To import the remaining assets, start from a clean Git checkout with Node.js
-20+ and Git installed:
+No further import is required. To reproduce the pinned library, start from a
+clean Git checkout with Node.js 20+ and Git installed:
 
 ```sh
 npm run assets:import

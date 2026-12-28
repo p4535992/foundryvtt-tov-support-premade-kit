@@ -31,11 +31,14 @@ specific Black Flag system version is claimed to be supported yet.
 | --- | --- |
 | [Sequencer](https://foundryvtt.com/packages/sequencer/) | Register and play the kit's own animation entries |
 | [Token Magic FX](https://foundryvtt.com/packages/tokenmagic) | Candidate for token effects; detection only |
+| [DFreds Convenient Effects](https://foundryvtt.com/packages/dfreds-convenient-effects) | Optional custom active effects; detection only, live compatibility not tested |
 | Jules & Ben's Animated Assets ([Free](https://foundryvtt.com/packages/JB2A_DnD5e), [Patreon and documentation](https://jb2a.com/)) | Optional media provider; detection only |
 | [Boss Loot / BLFX](https://foundryvtt.com/creators/boss-loot/) | Optional media provider; detection only |
 
 The listed tools are optional. No provider-specific game logic or
-compatibility with Black Flag is assumed. The kit does not require CAT,
+compatibility with Black Flag is assumed. DFreds' pre-built D&D5e and SW5e
+sets are not assumed compatible with Black Flag; only custom effects are a
+candidate for future integration. The kit does not require CAT,
 CPR, Midi-QOL, DAE or any other D&D5e automation engine.
 
 ## Integrated animation libraries
@@ -50,10 +53,10 @@ Their original legacy Foundry scripts are not executed.
 | Total | 1,221 | 151 | |
 
 > [!IMPORTANT]
-> Media are being committed incrementally as regular Git files, not submodules.
-> The complete upstream library is approximately 1.33 GB. See the
-> [local asset index](assets/animated-spell-effects/index.json) for the exact
-> files currently included. The importer below can complete the remaining import.
+> The complete pinned library is committed as regular Git files, not submodules:
+> 1,372 original media files (1,330,014,938 bytes). The
+> [local asset index](assets/animated-spell-effects/index.json) records
+> `complete: true`. No further import is required; the importer can reproduce it.
 
 Original artist and author: Jack Kerouac. See
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), the preserved

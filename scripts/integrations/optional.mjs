@@ -1,8 +1,9 @@
-// Generic Foundry media tools only. Presence does not imply compatibility
+// Optional Foundry media and effect tools. Presence does not imply compatibility
 // with Black Flag, and no integration executes another module's API.
 export const OPTIONAL_MODULES = Object.freeze({
     sequencer: {ids: ['sequencer']},
     tokenMagicFX: {ids: ['tokenmagic']},
+    dfredsConvenientEffects: {ids: ['dfreds-convenient-effects']},
     jb2a: {ids: ['JB2A_DnD5e', 'jb2a_patreon'], title: /\bJB2A\b|Jules\s*(?:&|and)\s*Ben/i},
     bossLoot: {ids: [], title: /\bBoss\s*Loot\b|\bBLFX\b/i},
     animatedSpellEffectsCartoon: {ids: ['animated-spell-effects-cartoon']},

@@ -16,7 +16,7 @@ test('Black Flag is the only supported system and there are no required module d
     assert.equal(SYSTEM_ID, 'black-flag');
     assert.deepEqual(manifest.relationships.systems, [{id: SYSTEM_ID, type: 'system'}]);
     assert.deepEqual(manifest.relationships.requires, []);
-    assert.deepEqual(manifest.relationships.recommends.map(m => m.id), ['sequencer', 'tokenmagic']);
+    assert.deepEqual(manifest.relationships.recommends.map(m => m.id), ['sequencer', 'tokenmagic', 'dfreds-convenient-effects']);
 });
 
 test('missing optional media modules are nonfatal', () => {
@@ -61,5 +61,18 @@ test('module initializes using only Black Flag and local assets', async () => {
         delete globalThis.Hooks;
         delete globalThis.game;
         delete globalThis.Sequencer;
+    }
+});
+
+test('DFreds Convenient Effects is optional and its status uses the exact module ID', () => {
+    const id = 'dfreds-convenient-effects';
+    assert.ok(manifest.relationships.recommends.some(mod => mod.id === id));
+    assert.ok(!manifest.relationships.requires.some(mod => mod.id === id));
+    assert.deepEqual(getOptionalModuleStatus(new Map()).dfredsConvenientEffects,
+        {installed: false, active: false, modules: []});
+    for (const active of [false, true]) {
+        const modules = new Map([[id, {active, version: '9.3.5'}]]);
+        assert.deepEqual(getOptionalModuleStatus(modules).dfredsConvenientEffects,
+            {installed: true, active, modules: [{id, active, version: '9.3.5'}]});
     }
 });

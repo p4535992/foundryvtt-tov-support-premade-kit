@@ -44,6 +44,10 @@
       {
         "id": "tokenmagic",
         "type": "module"
+      },
+      {
+        "id": "dfreds-convenient-effects",
+        "type": "module"
       }
     ]
   },
