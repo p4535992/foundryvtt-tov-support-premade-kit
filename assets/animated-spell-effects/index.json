@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "complete": false,
+  "complete": true,
   "sources": [
     {
       "id": "cartoon",
@@ -8219,6 +8219,42 @@
       "path": "spell-effects/water/water_fall_SQUARE_01.webm",
       "sha": "5b781e9b30e412b535da569abee3c2a747ad0942",
       "size": 14433119
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/water/water_fountain_SQUARE_01.webm",
+      "sha": "0022f47f46b3a793688136aff57196ad22225dbb",
+      "size": 14202588
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/water/water_portal_CIRCLE_01.webm",
+      "sha": "4c5d5025a809dd78ce202043cfd0a40ca0da682b",
+      "size": 4409965
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/water/water_splash_SQUARE_01.webm",
+      "sha": "72a0acb3207deeec5f4c9831956b624c65fede01",
+      "size": 13341392
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/water/water_splash_SQUARE_02.webm",
+      "sha": "884e95570f70d1c197266c058b692acd3db3fdca",
+      "size": 4333602
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/water/water_swirl_SQUARE_01.webm",
+      "sha": "93cfb584d2030c8f8949190be678a4a80ccfc9c6",
+      "size": 14626598
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/water/water_wave_SQUARE_01.webm",
+      "sha": "64f75f6cbcf3f8a0bd4affdc729c0ce818f62a78",
+      "size": 4384629
     }
   ]
 }
