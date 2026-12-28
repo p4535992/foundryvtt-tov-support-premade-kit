@@ -1,6 +1,6 @@
 {
-  "id": "tov-support-premade-kit",
-  "title": "ToV Support Premade Kit",
+  "id": "support-premade-kit-tov",
+  "title": "Support Premade Kit - ToV",
   "description": "Independent premade automation and animation framework for Tales of the Valiant and the Black Flag Roleplaying system.",
   "version": "0.1.0",
   "compatibility": {
@@ -52,6 +52,6 @@
     ]
   },
   "packs": [],
-  "url": "https://github.com/p4535992/foundryvtt-tov-support-premade-kit",
+  "url": "https://github.com/p4535992/foundryvtt-support-premade-kit-tov",
   "readme": "README.md"
 }

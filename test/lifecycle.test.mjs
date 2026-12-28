@@ -9,7 +9,7 @@ const pkg = JSON.parse(readFileSync(new URL('../package.json', import.meta.url),
 const index = JSON.parse(readFileSync(new URL('../assets/animated-spell-effects/index.json', import.meta.url), 'utf8'));
 
 test('Black Flag is the only supported system and there are no required module dependencies', () => {
-    assert.equal(MODULE_ID, 'tov-support-premade-kit');
+    assert.equal(MODULE_ID, 'support-premade-kit-tov');
     assert.equal(manifest.id, MODULE_ID);
     assert.equal(manifest.title, MODULE_TITLE);
     assert.equal(pkg.name, MODULE_ID);

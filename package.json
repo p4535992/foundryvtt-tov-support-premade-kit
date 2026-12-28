@@ -1,5 +1,5 @@
 {
-  "name": "tov-support-premade-kit",
+  "name": "support-premade-kit-tov",
   "version": "0.1.0",
   "private": true,
   "type": "module",
@@ -13,6 +13,6 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/p4535992/foundryvtt-tov-support-premade-kit.git"
+    "url": "git+https://github.com/p4535992/foundryvtt-support-premade-kit-tov.git"
   }
 }

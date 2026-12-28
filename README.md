@@ -1,11 +1,11 @@
-# ToV Support Premade Kit
+# Support Premade Kit - ToV
 
 An independent starter module for Foundry VTT's
 [Black Flag Roleplaying system](https://foundryvtt.com/packages/black-flag)
 (Tales of the Valiant).
 
 This is a sister project to
-[D&D5e Support Premade Kit](https://github.com/p4535992/foundryvtt-dnd5e-support-premade-kit),
+[Support Premade Kit - D&D5e](https://github.com/p4535992/foundryvtt-support-premade-kit-dnd5e),
 sharing only system-independent infrastructure and animation assets.
 It does not depend on the D&D5e system or its automation modules.
 
@@ -80,19 +80,19 @@ for instructions and licensing considerations.
 ### Runtime animation API
 
 ```js
-const api = game.modules.get('tov-support-premade-kit').api;
+const api = game.modules.get('support-premade-kit-tov').api;
 const status = api.getStatus();
 const assets = await api.getAnimationAssets();
 const file = await api.getAnimationAssetPath('classic.spell-effects.air.clouds_lightning_circle_01');
 ```
 
 With Sequencer active, the kit registers a separate namespace
-`tov-support-premade-kit-ase`. For example:
+`support-premade-kit-tov-ase`. For example:
 
 ```js
 await new Sequence()
     .effect()
-    .file('tov-support-premade-kit-ase.classic.spell-effects.air.clouds_lightning_circle_01')
+    .file('support-premade-kit-tov-ase.classic.spell-effects.air.clouds_lightning_circle_01')
     .atLocation(token)
     .play();
 ```
@@ -122,7 +122,7 @@ test/                        Unit and lifecycle tests
 ## Local development
 
 Place the checkout under the Foundry user data
-`Data/modules/tov-support-premade-kit/` directory, enable the module in a
+`Data/modules/support-premade-kit-tov/` directory, enable the module in a
 Black Flag world, and inspect its status from the browser console.
 
 ```sh
