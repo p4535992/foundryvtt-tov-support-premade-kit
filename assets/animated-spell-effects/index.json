@@ -6242,15 +6242,201 @@
     },
     {
       "library": "classic",
+      "path": "spell-effects/energy/energy_beam_RAY_03.webm",
+      "sha": "1edb94936795491549f6a2b570dc9924f166b4ab",
+      "size": 1781314
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/energy_beam_RAY_04.webm",
+      "sha": "3065a7ef8d4caaf91f48c0e0d106dc7be38646d7",
+      "size": 1625712
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/energy_beam_RAY_05.webm",
+      "sha": "5bc49ad4bcee59c7cd506091cff5c482f484febd",
+      "size": 1638389
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/energy_beam_RAY_06.webm",
+      "sha": "9d9bdaf687fc51de722c05aea81d6544e52f743f",
+      "size": 1617650
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/energy_beam_RAY_07.webm",
+      "sha": "2a92932ccb9ec1c184f0b02271893ca704630d6c",
+      "size": 1620829
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/energy_beam_RAY_08.webm",
+      "sha": "2376dba281b219006ef736e9d279902f95a5dc9f",
+      "size": 1613560
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/energy_beam_RAY_09.webm",
+      "sha": "a9eb3b73175b024bf9180b8aebc099beb3d11afa",
+      "size": 1623745
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/energy_beam_RAY_10.webm",
+      "sha": "92258cb7fe0372f71d209e3869f64bbe883ce4b8",
+      "size": 1587081
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/energy_beam_RAY_11.webm",
+      "sha": "ea454e59462dc795898e8c6e6448b085aac817f8",
+      "size": 1966615
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/energy_blast_RAY_01.webm",
+      "sha": "ffd8ca48cb55a7415d6f602e55e15f0607bf709d",
+      "size": 883440
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/energy_blast_RAY_02.webm",
+      "sha": "76986a8fdc496ee99ceff0605842bcde81fedad4",
+      "size": 1369041
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/energy_blast_RAY_03.webm",
+      "sha": "42cd83b3a2637b3292d29d0ad523a2d0d8a33706",
+      "size": 996197
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/energy_blast_RAY_04.webm",
+      "sha": "96c2e2346151aebb3390df82635e64eb5314e101",
+      "size": 840758
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/energy_blast_RAY_05.webm",
+      "sha": "c560989ba217bd6010418e9402943719e5c81cbe",
+      "size": 3211670
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/energy_blast_RAY_06.webm",
+      "sha": "5928fa8a9e8b25bb083e06806b7661d6ae7cf52b",
+      "size": 3163687
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/energy_blast_RAY_07.webm",
+      "sha": "9d786482f09ea5565159b834853b7abf2e605f66",
+      "size": 3154774
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/energy_blast_RAY_08.webm",
+      "sha": "0f26f4c69b5c65ea69a5ec4b0c88c1d36ab2a769",
+      "size": 3265722
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/energy_blast_RAY_09.webm",
+      "sha": "d82773f80728c63febc7cb76773f49622670dad9",
+      "size": 2746324
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/energy_circle_CIRCLE_01.webm",
+      "sha": "ab766b927d9e9cbcbec421b8287169a3057f789d",
+      "size": 6087195
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/energy_circle_CIRCLE_02.webm",
+      "sha": "da31d06e80ade92a1f01601a49485ef0a6780f63",
+      "size": 6329655
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/energy_circle_CIRCLE_03.webm",
+      "sha": "b5873ac27954eb363dd8cd8c7b3899d18c19c747",
+      "size": 6009204
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/energy_circle_CIRCLE_04.webm",
+      "sha": "3157d184409281e6c261fe8ea38f7aa7717c9f27",
+      "size": 6255707
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/energy_circle_CIRCLE_05.webm",
+      "sha": "2c7683fd51bf6095f2ff9a5b8181ef0214d87064",
+      "size": 5286930
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/energy_explosion_02.webm",
+      "sha": "a7eab63efac23c0d2a0f2ab5f4b8f122c17a0dc8",
+      "size": 343005
+    },
+    {
+      "library": "classic",
       "path": "spell-effects/energy/energy_explosion_CIRCLE_01.webm",
       "sha": "d8727c07ff1e397cabcdf8707d782e9ebd802417",
       "size": 199345
     },
     {
       "library": "classic",
+      "path": "spell-effects/energy/energy_explosion_CIRCLE_03.webm",
+      "sha": "72f02b237d60df7e997d53bb453d50cfce15695f",
+      "size": 528326
+    },
+    {
+      "library": "classic",
       "path": "spell-effects/energy/energy_explosion_CIRCLE_04.webm",
       "sha": "9e34523fa2b07a66bed7b76832ed57572c005c7d",
       "size": 213642
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/energy_explosion_CIRCLE_05.webm",
+      "sha": "2db7fc18599968fcd0d3fad64437ed9cf3db2b4d",
+      "size": 705842
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/energy_explosion_CIRCLE_06.webm",
+      "sha": "14b24c81a054ad864fcfc8b64aae4b87fc65af6c",
+      "size": 551904
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/energy_impact_01.webm",
+      "sha": "0137e69821785ce8bfe0e76e170f66c1e6c81a1c",
+      "size": 1293873
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/energy_lightning_RAY_01.webm",
+      "sha": "bf7c2757830b40a63efd57f652f2d75485025770",
+      "size": 4121076
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/energy_portal_CIRCLE_01.webm",
+      "sha": "2dd862a90a25609e06c911cbc2525d4f8fb2479e",
+      "size": 17040388
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/energy_portal_strange_CIRCLE.webm",
+      "sha": "104e968ad3249bdb12f9caa4db94db9649f2d13c",
+      "size": 15306671
     },
     {
       "library": "classic",
