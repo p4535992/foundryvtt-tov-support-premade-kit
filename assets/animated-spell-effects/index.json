@@ -5144,9 +5144,609 @@
     },
     {
       "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_021_800x800.webm",
+      "sha": "0f8db564c46e32c0b928634a001998bbe95c40ea",
+      "size": 152291
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_023_800x800.webm",
+      "sha": "48114c0e61f0e18eccab92cac0bbfc00b5d75b36",
+      "size": 216708
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_025_800x800.webm",
+      "sha": "5d0a1996aea54fcd7eacae76a3e39036a16f953a",
+      "size": 214106
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_027_800x800.webm",
+      "sha": "a86ba5250967f7b5320492d21cdb0f9a692ff6e2",
+      "size": 175833
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_029_800x800.webm",
+      "sha": "068c26610b0b3cd5d1038951da3360f32f3374c8",
+      "size": 104453
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_031_800x800.webm",
+      "sha": "bbf4c75e6eb6f2ee07585ca1111ab1e895ab0855",
+      "size": 94135
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_033_800x800.webm",
+      "sha": "68983cae0c04d7aba02c477b26837af9cb653e21",
+      "size": 116688
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_035_800x800.webm",
+      "sha": "da7732570ecefe97254245e8abf88887f59dba3a",
+      "size": 111539
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_037_800x800.webm",
+      "sha": "4ab1f22884441761ae43311b48b05e19f37b9256",
+      "size": 56650
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_039_800x800.webm",
+      "sha": "7fcf51d6ddcf85663a1b1f5553ca7b9543f472d4",
+      "size": 55782
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_041_800x800.webm",
+      "sha": "32b0e3d337177b4dfedef778dfda6a6aea1d7293",
+      "size": 102758
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_043_800x800.webm",
+      "sha": "5a9ee5d87d05b126cc726057171cd8943db5c683",
+      "size": 120458
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_045_800x800.webm",
+      "sha": "f7fadf6c43e0bd5e87ef77141d771390902cf49b",
+      "size": 141372
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_047_800x800.webm",
+      "sha": "7963e6f72eac98cd9a3c60a729ee2cc8338074e7",
+      "size": 32144
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_049_800x800.webm",
+      "sha": "6bac509d0c50ccf4b00356d10086a20ad808bb0a",
+      "size": 132574
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_051_800x800.webm",
+      "sha": "a3fd7a5faa4eeb986c6faee77fab55085664ab94",
+      "size": 107729
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_053_800x800.webm",
+      "sha": "13d82a5e5bc00221f957e2beb6134ba094531317",
+      "size": 110554
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_055_800x800.webm",
+      "sha": "86c3add961e2f5820f50fc740a22af403c00fc64",
+      "size": 147040
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_057_800x800.webm",
+      "sha": "c3e9aa1a0bcdfd6edce648be995725ff378f7362",
+      "size": 238905
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_059_800x800.webm",
+      "sha": "3f88b64be8e8b44e833b059064bd69f5c75d8226",
+      "size": 109700
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_061_800x800.webm",
+      "sha": "f320cad785b6512005d2effd31e6030ff469dfe5",
+      "size": 97723
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_063_800x800.webm",
+      "sha": "343a88c8c6143d278b6c784c0f07df04787bd589",
+      "size": 104675
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_065_800x800.webm",
+      "sha": "0581c5e727e149f6a02da75dd3d942f855f18fef",
+      "size": 60807
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_067_800x800.webm",
+      "sha": "6c325836fd46f3908ed3a5129f90d60b45d28e36",
+      "size": 159451
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_069_800x800.webm",
+      "sha": "16238a61ab0f5fe90f0a40d3a52616faaa3fdc7e",
+      "size": 71698
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_071_800x800.webm",
+      "sha": "8ed54891a6bde0e9421799f1a03a5d0fedf820ba",
+      "size": 63312
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_073_800x800.webm",
+      "sha": "b6f6f94ae20abf49fdf6fb32a4c07052f2d76460",
+      "size": 132543
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_075_800x800.webm",
+      "sha": "9f59bd1079cd88c9baf70557e08609386630961d",
+      "size": 84653
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_077_800x800.webm",
+      "sha": "a7af03714eb369212c83563b56e2511795d43a97",
+      "size": 80652
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_079_800x800.webm",
+      "sha": "12a23c2c3a3f6e1a9cc32edd0c6e9004542985a0",
+      "size": 53381
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_081_800x800.webm",
+      "sha": "4488d7d8d1727862f673beaec70499ffe69f29ad",
+      "size": 124856
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_083_800x800.webm",
+      "sha": "d0d309333e0b16ff014b85fe0bd8e549ac8ef709",
+      "size": 196877
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_085_800x800.webm",
+      "sha": "4255b3ceaf6e1d2cb52256c09f2f286dad3b9a85",
+      "size": 155728
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_087_800x800.webm",
+      "sha": "86818146f9df4b8b852e7cd620414d82198d57c4",
+      "size": 81012
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_089_800x800.webm",
+      "sha": "8f1c1ff0b0b6a3ccc8bc3612f87f21c6dfa0d3d1",
+      "size": 67594
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_091_800x800.webm",
+      "sha": "1375875bc0c229512d82573b361d8f77fcf7ca4e",
+      "size": 87550
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_093_800x800.webm",
+      "sha": "94e3223bab0bc182ee242e902744adb06e5a3db3",
+      "size": 209456
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_095_800x800.webm",
+      "sha": "00aec497abcf33ef718a62c7896cadfc16596c33",
+      "size": 94145
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_097_800x800.webm",
+      "sha": "8a7f6326ff51fb6a9ff5d8b96e6c7c343fc44642",
+      "size": 197279
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_099_800x800.webm",
+      "sha": "8701a75a65e07ee9dad48f39b62c3c2ea7a5cc25",
+      "size": 119887
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_101_800x800.webm",
+      "sha": "7ce078abc56bbc56d82247dcfb23faaee96e1047",
+      "size": 114666
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_103_800x800.webm",
+      "sha": "74deb4b414b274b1be887cb60a7105dbb3f40eb1",
+      "size": 110752
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_105_800x800.webm",
+      "sha": "dfa2ed53c0b8e9a98f43c60da96f8a0f57d2c624",
+      "size": 179294
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_107_800x800.webm",
+      "sha": "afa5cf16a2d6415cf06e12d1b918ae1104ba455e",
+      "size": 103381
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_109_800x800.webm",
+      "sha": "7103025b17f9c28d3a42eeeb9fe69dd4eea8687c",
+      "size": 102394
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_111_800x800.webm",
+      "sha": "f8026a52f06e62700a8692cd5a48dbde32608175",
+      "size": 47489
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_113_800x800.webm",
+      "sha": "5c7774bd42271fb4a49b0792fe60bfe58e25f26f",
+      "size": 139338
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_115_800x800.webm",
+      "sha": "76d2e4840d83b260c5dce079d4a980b0f7c4ee6e",
+      "size": 109436
+    },
+    {
+      "library": "cartoon",
       "path": "spell-effects/cartoon/sparks/sparks_117_800x800.webm",
       "sha": "601d3eeb83dd35753e8f7691845ad46ece6402df",
       "size": 23285
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_119_800x800.webm",
+      "sha": "2625098cf60394930cb58835c7b61c2dd633bd67",
+      "size": 56136
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_121_800x800.webm",
+      "sha": "65c0d38ff4558468464b43c86ec529b5ee9b241d",
+      "size": 38106
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_123_800x800.webm",
+      "sha": "4117a42bcc6c3550bf6cf02c6ea4eaf1f1b0db8f",
+      "size": 309516
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_125_800x800.webm",
+      "sha": "9f5f6a689cb4f5d6de605f9539b8b22315f0ea8e",
+      "size": 85987
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_127_800x800.webm",
+      "sha": "5399c8b3f072eea2e32f9c8ab808b6b5e5fb5563",
+      "size": 133809
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_129_800x800.webm",
+      "sha": "21f3fbbed4c04ea393f7f7e1cb1d4b32da8a440e",
+      "size": 260242
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_131_800x800.webm",
+      "sha": "018d95cc2965faa6b90cceef4ffe01b37bc4b830",
+      "size": 141366
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_133_800x800.webm",
+      "sha": "cb915e0dfea97b05ad6dff3e969d1ff234d9979b",
+      "size": 148505
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_135_800x800.webm",
+      "sha": "f69cc3219baf4b9f7ea7676565cf9f8ffd35bd42",
+      "size": 95284
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_137_800x800.webm",
+      "sha": "661cde79a97f54944803773f5a3b0a6ab503dfaf",
+      "size": 498869
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_139_800x800.webm",
+      "sha": "0f1de62b5b79baac31b8c58961912cbcd24d6ac0",
+      "size": 197512
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_141_800x800.webm",
+      "sha": "52965c0df8f2f690d6e469019466204cc9dd31e0",
+      "size": 423777
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_143_800x800.webm",
+      "sha": "f6a37fb78051d1083ac9aa4bb52d4c7a92dc4f23",
+      "size": 201995
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_145_800x800.webm",
+      "sha": "fb7234bf8580de378795bc90e7b8f45eb6f79f60",
+      "size": 41375
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_147_800x800.webm",
+      "sha": "aebccb78bc6a04434a3a2049b1360d266fe63b2e",
+      "size": 46880
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_149_800x800.webm",
+      "sha": "2bdb20f020016a87e0b7b70be8d5dd7c42deda33",
+      "size": 130688
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_151_800x800.webm",
+      "sha": "8dae2e83c38db1a127be618720dce762d55e02a2",
+      "size": 29405
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_153_800x800.webm",
+      "sha": "f9d44e7b9d7b0a4b259c2fdc11d75a0d6f183f90",
+      "size": 77447
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_155_800x800.webm",
+      "sha": "ec13d89f1b51ad8accb30c47fd2ff707d55d3ca3",
+      "size": 205970
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/sparks/sparks_157_800x800.webm",
+      "sha": "c9aac459af24ed133937e0740f88cf31c3c8cac0",
+      "size": 787510
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/acid_splash_800x800.webm",
+      "sha": "3297ff7a5ddd44528073005b037adde6b8772834",
+      "size": 112737
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/acid_splash_CIRCLE_02.webm",
+      "sha": "652794a78f494af7458bc0ee0b36f0c9fdad189e",
+      "size": 81126
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/create_water_CIRCLE_01.webm",
+      "sha": "7f193c144752f34027031d447196f225e30d9393",
+      "size": 102626
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/create_water_CIRCLE_02.webm",
+      "sha": "ece31fb2f5d12e4352e2dc125f84e2c0e51522da",
+      "size": 83819
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/ice_blast_RECTANGLE_01.webm",
+      "sha": "8718d731dedf2b86853afb8d54ef19a268010852",
+      "size": 636553
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_001_800x800.webm",
+      "sha": "12c1c34085659c786c695f2c5c2f512fae50f6b1",
+      "size": 82479
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_003_800x800.webm",
+      "sha": "0f4fa403ba5f46a11e981d6d4895c5559c92eb3e",
+      "size": 83304
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_005_800x800.webm",
+      "sha": "a974c75c37d827fe4743b212dfa0f2b56dc04552",
+      "size": 70457
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_007_800x800.webm",
+      "sha": "aaa7cd37c6ab57374b206d84d7cb5389757483f3",
+      "size": 96554
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_009_800x800.webm",
+      "sha": "dcc249257f3da5acfc8629ae3c637db76e0748d3",
+      "size": 83048
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_011_800x800.webm",
+      "sha": "e7cef76a55ca59f2e4f16b1da46daeaf37077396",
+      "size": 135254
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_013_800x800.webm",
+      "sha": "a0f2a078db366e9e5ec2ca012e1b63b9ce1d5352",
+      "size": 74425
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_015_800x800.webm",
+      "sha": "e06a8952a63fc0035f439a6f62897edd23accd8d",
+      "size": 95873
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_017_800x800.webm",
+      "sha": "544435dfc56911a7157a3338829812c5bf8c802c",
+      "size": 87094
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_019_800x800.webm",
+      "sha": "d237b36a08711bb9314b0122eb3fef8c32f72012",
+      "size": 76023
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_021_800x800.webm",
+      "sha": "bb02fe73a733193b34871a43b0551d6c970a1909",
+      "size": 81523
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_023_800x800.webm",
+      "sha": "4f02c8548391dfb33e7c9bf7ad00526411ec8fe2",
+      "size": 76584
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_025_800x800.webm",
+      "sha": "56aa9d0e47aa375fc353c2b2190c5ffe658e6aa7",
+      "size": 54418
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_027_800x800.webm",
+      "sha": "0a7cd6194f4f2da11967e6f51e9129cf954ce010",
+      "size": 84385
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_029_800x800.webm",
+      "sha": "40ba7bbf85c5a087b7fa1b18e6ef2065b9fe3651",
+      "size": 134621
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_031_800x800.webm",
+      "sha": "234fc526891044895da8410585b244cf875d0434",
+      "size": 94518
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_033_800x800.webm",
+      "sha": "be6dcbcaa189c48920d9ee0772741d981a56aec2",
+      "size": 104832
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_035_800x800.webm",
+      "sha": "42791f377607006939c32c9050d03a5b4970696c",
+      "size": 261999
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_037_800x800.webm",
+      "sha": "8d871da65d36ec8a0bddbc6e5b5b7d205b20db6e",
+      "size": 105247
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_039_800x800.webm",
+      "sha": "cb97e13a4f828ebd9babdd6e4aa39115c1ae8916",
+      "size": 112006
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_041_800x800.webm",
+      "sha": "2d596f88ca8679fe0a631d71d73322c06d286531",
+      "size": 51845
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_043_800x800.webm",
+      "sha": "53dee84c51e65f3af9b3b294caf76a3486eb507c",
+      "size": 58880
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_045_800x800.webm",
+      "sha": "8c91e6b6128d01ef50b262662e0f146dc2d168d2",
+      "size": 122797
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_047_800x800.webm",
+      "sha": "591f68e5150c8fe6363b21a479d010b73eddcc87",
+      "size": 60704
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_049_800x800.webm",
+      "sha": "30647bfa78954b87e0ebaa29094277980c52c38a",
+      "size": 94844
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_051_800x800.webm",
+      "sha": "29822f0ec153644f67d9c53d62e566716165aa68",
+      "size": 192477
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/water/liquid_053_800x800.webm",
+      "sha": "4b14089a42141727f9a96a1903023951e82634f5",
+      "size": 86456
     },
     {
       "library": "cartoon",
