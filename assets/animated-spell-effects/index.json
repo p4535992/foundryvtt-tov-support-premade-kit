@@ -6440,6 +6440,66 @@
     },
     {
       "library": "classic",
+      "path": "spell-effects/energy/energy_quickburst_03.webm",
+      "sha": "80b4e70804a8ee377c50eb1081a16f639e123564",
+      "size": 939527
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/energy_quickburst_05.webm",
+      "sha": "71712d45b8ca4a9a35a7e898f0ebe1a054f340a3",
+      "size": 928145
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/energy_quickburst_CIRCLE_01.webm",
+      "sha": "d4c40d549752779068abf07c4bb69643d2f46dd0",
+      "size": 961166
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/energy_quickburst_CIRCLE_04.webm",
+      "sha": "04668dbb1c30a6abe77edd238496dc052f97d3b0",
+      "size": 905856
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/energy_quickburst_CIRCLE_06.webm",
+      "sha": "0ce9105a4d0427055d0c0b997e336bbacb29a942",
+      "size": 598681
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/energy_quickburst_CIRCLE_07.webm",
+      "sha": "2d0a5dbd31970a3ce3ca5b0570d358f13b3babbb",
+      "size": 3728987
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/energy_shield_CIRCLE_01.webm",
+      "sha": "b1021703daf3fea8b71035482b72c10bc2bc1326",
+      "size": 1883794
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/energy_shield_CIRCLE_02.webm",
+      "sha": "a750d062deabb06e123cc6a9727cc7cba7707cf4",
+      "size": 733984
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/energy_shield_CIRCLE_03.webm",
+      "sha": "5591c575d375c0892e4d9c2b3149648e59b72d87",
+      "size": 1949659
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/energy_shield_CIRCLE_04.webm",
+      "sha": "9f39499d30493364b44abd8c4851c85ebdad1046",
+      "size": 3505344
+    },
+    {
+      "library": "classic",
       "path": "spell-effects/energy/energy_throw_RAY_01.webm",
       "sha": "aa3eddd649c8f0575fc86d597d4bf8cc72662aaf",
       "size": 270930
@@ -6449,6 +6509,12 @@
       "path": "spell-effects/energy/energy_throw_RAY_02.webm",
       "sha": "7f5a62275e505ae4b076f5fa9efa97e65e50c68d",
       "size": 265927
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/energy_throw_RAY_03.webm",
+      "sha": "7131e70ce96326c7e19311aae22fc264feb3b7be",
+      "size": 271243
     },
     {
       "library": "classic",
@@ -6464,9 +6530,285 @@
     },
     {
       "library": "classic",
+      "path": "spell-effects/energy/energy_throw_RAY_06.webm",
+      "sha": "4c5d82a46582868ed01f2b6a07eedb10b20f27ba",
+      "size": 490101
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/energy_throw_RAY_07.webm",
+      "sha": "2c84cfc33600b866776ee1345d90cbcb5ecb2df8",
+      "size": 502623
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/energy_throw_RAY_08.webm",
+      "sha": "e23cf9d692678569009703c6e01f24e514cff1f5",
+      "size": 1032835
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/energy_throw_RAY_09.webm",
+      "sha": "27d0f26a46d7a1fc8920437801922f1af7faf248",
+      "size": 1349674
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/energy_throw_RAY_10.webm",
+      "sha": "a781581040ea93594649ba09fa21475f388ffdcb",
+      "size": 1313176
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/energy/flash_CIRCLE_01.webm",
+      "sha": "32fa28507b2fe7921d8e7b64a075fcdb94a6d273",
+      "size": 880170
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/fire/embers_CIRCLE_01.webm",
+      "sha": "73da277a9b0f0c5e1e0f06cfe16b62a0399fc347",
+      "size": 4120509
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/fire/embers_CIRCLE_02.webm",
+      "sha": "ffb56ed55ae1fab1c9aee5673f3150dc252e06f6",
+      "size": 9557352
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/fire/embers_CIRCLE_03.webm",
+      "sha": "f40dc1cae2f45b721e14699af722c1990246dfac",
+      "size": 515539
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/fire/explosion_CIRCLE_01.webm",
+      "sha": "3b3500554fa93e855523c99df5e9a64bfb58df15",
+      "size": 570859
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/fire/fire_ball_CIRCLE_02.webm",
+      "sha": "b2395a15165f40ee989b496ef466c244ee5be74f",
+      "size": 698535
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/fire/fire_ball_CIRCLE_03.webm",
+      "sha": "0ff2b5771432ab4ce58ad17812cf78a98e31deff",
+      "size": 835637
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/fire/fire_ball_CIRCLE_04.webm",
+      "sha": "57dbd8b51b887c3d673ca4831c464dba5e67479b",
+      "size": 542243
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/fire/fire_ball_CIRCLE_05.webm",
+      "sha": "c3036d1a76f75d16040bd34b00063dc1cf46e41c",
+      "size": 655404
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/fire/fire_ball_CIRCLE_07.webm",
+      "sha": "29c6187ca7a60b789f823a11b833465bf4e959dc",
+      "size": 1270925
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/fire/fire_ball_CIRCLE_08.webm",
+      "sha": "12685775861066ca4c7aefa31b459653a3b5d97c",
+      "size": 700644
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/fire/fire_ball_RAY_01.webm",
+      "sha": "6a39495a5fba18c312825e08945a13c4d43e5980",
+      "size": 669533
+    },
+    {
+      "library": "classic",
       "path": "spell-effects/fire/fire_ball_RAY_02.webm",
       "sha": "0243f3847d09d7d6cd9df1d1fc50eba483317263",
       "size": 211295
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/fire/fire_ball_RAY_03.webm",
+      "sha": "68e7d190a95197afb3d7d5e890ccee9b0bfe91ac",
+      "size": 1618356
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/fire/fire_ball_RAY_04.webm",
+      "sha": "09a72cb89e108a8121ae1e7cb6917a307de9d8ae",
+      "size": 437209
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/fire/fire_ball_rotating_CIRCLE_01.webm",
+      "sha": "23d07ee57e899a9555345ed3cc31145b9bab8d2f",
+      "size": 1198489
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/fire/fire_ball_rotating_CIRCLE_02.webm",
+      "sha": "1507f888e7d4c224a71f9d93b8fb40d992db4f18",
+      "size": 1520067
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/fire/fire_ball_rotating_CIRCLE_03.webm",
+      "sha": "08cd9cdcfbcbcf1ba91cd735a88c198052e94a4a",
+      "size": 1301432
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/fire/fire_ball_rotating_CIRCLE_04.webm",
+      "sha": "44e3098b57f946427e928cf615c391bca4bfa396",
+      "size": 1322586
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/fire/fire_ball_SQUARE_02.webm",
+      "sha": "838b5282f748be83185284c47f7e40f0b6c5e939",
+      "size": 8753564
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/fire/fire_ball_yellow.webm",
+      "sha": "dfeae2c85eebbef968552663db82037ab40e5f9d",
+      "size": 1351229
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/fire/fire_beam_RAY_01.webm",
+      "sha": "fa3b92bc179944e5dc3898ed36e75a2bdf033010",
+      "size": 3443250
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/fire/fire_beam_RAY_02.webm",
+      "sha": "9033b8f95ddf35a5eb71d992a9b1fc9af2f0f527",
+      "size": 1626381
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/fire/fire_beam_RAY_03.webm",
+      "sha": "2d1dbd1f1c46e9ca76ba4e4eef2638b0094a59d1",
+      "size": 2119499
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/fire/fire_bird_CIRCLE_01.webm",
+      "sha": "58ddd435f386aec1a5e353d739f3209f1ea452fe",
+      "size": 12819348
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/fire/fire_blast_RAY_01.webm",
+      "sha": "b2c3207c3b2df8f1aa6e117aef69d420b70c99b1",
+      "size": 1168995
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/fire/fire_blast_real_RAY_01.webm",
+      "sha": "58fd6ae821e382504caeb39e82abad66a467a88e",
+      "size": 1171934
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/fire/fire_blast_real_RAY_02.webm",
+      "sha": "0a6b40c22c9531ad9dd85ea7743cdefc670b5bfe",
+      "size": 1976245
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/fire/fire_blast_zigzag_RAY_01.webm",
+      "sha": "bc84af5d6686dd0e1a74ab8d22fc7930ef88a9ca",
+      "size": 1144573
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/fire/fire_blast_zigzag_RAY_02.webm",
+      "sha": "58291a09ff62b3255664db968ba8a5a877c2d01c",
+      "size": 1243568
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/fire/fire_blast_zigzag_RAY_03.webm",
+      "sha": "b005383c591f1ce8545399f8617014507d9b7db5",
+      "size": 1165242
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/fire/fire_blast_zigzag_RAY_04.webm",
+      "sha": "4d501a3b283140d79a7c5c028f17af9f815e99c4",
+      "size": 1215400
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/fire/fire_blast_zigzag_RAY_05.webm",
+      "sha": "ab4962355a479a5037c8db09449fe1b19d39242f",
+      "size": 1262022
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/fire/fire_bolt_RAY_01.webm",
+      "sha": "b8f0fd81d4104cb5db62f077e8e68b510bd61d0b",
+      "size": 1481751
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/fire/fire_bolt_RAY_02.webm",
+      "sha": "2bc2e151f665b22580f1dad9df6f40e8bce7130c",
+      "size": 980880
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/fire/fire_bolt_RAY_03.webm",
+      "sha": "1eb780e6309c621daeff7a4fb1aee4f0e1213d0d",
+      "size": 637459
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/fire/fire_bolt_RAY_04.webm",
+      "sha": "bd0994bc56d065ca9255fe744e548fc8d9f3959d",
+      "size": 539880
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/fire/fire_breath_CONE_01.webm",
+      "sha": "ea1377d247fb3ea8d3f72259285ea88bba8e25f4",
+      "size": 591736
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/fire/fire_circle_CIRCLE_01.webm",
+      "sha": "184637e28cdd1cb6137131bb73aca0aeec3bc3cc",
+      "size": 628760
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/fire/fire_circle_CIRCLE_02.webm",
+      "sha": "3dd67ca7403379ac1d3ac190f2ebce94d208b3c1",
+      "size": 2745657
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/fire/fire_circle_CIRCLE_03.webm",
+      "sha": "291f46917eb38eaa03321bbe3cc6cfc1afdb9a35",
+      "size": 2854540
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/fire/fire_circle_CIRCLE_04.webm",
+      "sha": "44120992560259c6db7298c2881458ce23e938d8",
+      "size": 2969290
     },
     {
       "library": "classic",
