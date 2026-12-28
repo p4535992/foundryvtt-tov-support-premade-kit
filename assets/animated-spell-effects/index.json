@@ -1136,6 +1136,606 @@
     },
     {
       "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/acid_splash_blue_15ft.webm",
+      "sha": "3f33a6b857cd29040deeab1d47e703eee3e1e2c1",
+      "size": 115776
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/acid_splash_blue_30ft.webm",
+      "sha": "f260e7921352e9a739078d4b8e8ef3bb8dfc842e",
+      "size": 71529
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/acid_splash_blue_60ft.webm",
+      "sha": "c814f4ba4a1a260bb05234235e52e9e54a3fa8d4",
+      "size": 45050
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/acid_splash_blue_90ft.webm",
+      "sha": "dd29fafd8f29419e4ec1fca402cbeb6822d46ea2",
+      "size": 47540
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/acid_splash_green_0ft.webm",
+      "sha": "e3f0c7dca0524044210c2551e95e42b7601a0a3c",
+      "size": 57375
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/acid_splash_green_15ft.webm",
+      "sha": "fc675076d40ad51a14b874c68fefce985eaf358e",
+      "size": 123494
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/acid_splash_green_30ft.webm",
+      "sha": "b9e5c67c0d0292562fa5aa7456816ae23a81fcb3",
+      "size": 75696
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/acid_splash_green_60ft.webm",
+      "sha": "a60d08f0a9452121d5d747fcaaf8e1d14ef8e221",
+      "size": 46214
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/acid_splash_green_90ft.webm",
+      "sha": "2f35ca9d49f7d98d772c527eec466d6c71b3568e",
+      "size": 34905
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/acid_splash_purple_15ft.webm",
+      "sha": "13504db037f52ab73407f2286175c52e02cf769f",
+      "size": 132728
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/acid_splash_purple_30ft.webm",
+      "sha": "359cd3978a2b4e76c82f953d9b8674a27f89f48a",
+      "size": 80296
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/acid_splash_purple_60ft.webm",
+      "sha": "6101c0c719df50e6c1d6f33b2d74bf4427376c14",
+      "size": 47612
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/acid_splash_purple_90ft.webm",
+      "sha": "eaa5d7fc035985bb5247e2c6e6632ef0afbba7c0",
+      "size": 46862
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/acid_splash_red_15ft.webm",
+      "sha": "da6da809a19fa773b36ef1c3903ddca821926d89",
+      "size": 115228
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/acid_splash_red_30ft.webm",
+      "sha": "f330bf09d8610fc63372dc503089f042a6229cf8",
+      "size": 71364
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/acid_splash_red_60ft.webm",
+      "sha": "40699dbba701d56e7c1ff84db951276cc86a7cff",
+      "size": 44157
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/acid_splash_red_90ft.webm",
+      "sha": "79fa0582af32e1f793e32492f430a8dba857ce78",
+      "size": 32841
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/acid_splash_yellow_15ft.webm",
+      "sha": "d2ff3afad958865e0c7f22e3285c6544cfb601aa",
+      "size": 136710
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/acid_splash_yellow_30ft.webm",
+      "sha": "40872c68b6a6101aef85dbab56c17542f678f152",
+      "size": 82354
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/acid_splash_yellow_60ft.webm",
+      "sha": "0b2f581b233f16ba3f6eac7b033815ec26038b70",
+      "size": 48663
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/acid_splash_yellow_90ft.webm",
+      "sha": "ca88b744715fb79f8c41c95713b11d821888b9b1",
+      "size": 46934
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/eldritch_blast_blue_15ft.webm",
+      "sha": "3b4ade45be86d309b3d34608e788d805e18d9122",
+      "size": 536961
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/eldritch_blast_blue_30ft.webm",
+      "sha": "f464875a2698aedfaa8d76d04ca73b7958867b14",
+      "size": 853848
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/eldritch_blast_blue_5ft.webm",
+      "sha": "71b810ccc3d6d24c09d6d33e6cce3b89dfa391ae",
+      "size": 370250
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/eldritch_blast_blue_60ft.webm",
+      "sha": "dd654bb2141edc46a7800aea199db2a9e31a49d0",
+      "size": 1370353
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/eldritch_blast_blue_90ft.webm",
+      "sha": "8d7cd2c9ddb27313ebc62895bd8cad1e96b41fea",
+      "size": 1870908
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/eldritch_blast_green_15ft.webm",
+      "sha": "e4e09dc9a82d4cdc818583aca6ecd765d820781e",
+      "size": 510616
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/eldritch_blast_green_30ft.webm",
+      "sha": "3b71065b2179bf0a52b0e181e99b25d849635e36",
+      "size": 820161
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/eldritch_blast_green_5ft.webm",
+      "sha": "dae8f17b117629f96349076bef81772432af9f5b",
+      "size": 358046
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/eldritch_blast_green_60ft.webm",
+      "sha": "9bac63b8d995436c4dcfa76b22c02b8db2c07d62",
+      "size": 1337476
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/eldritch_blast_green_90ft.webm",
+      "sha": "93f47ef229ce3a1460ffbbab52a29322aef070f8",
+      "size": 1819500
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/eldritch_blast_purple_15ft.webm",
+      "sha": "102b25d13ccaefb708d901d646e880a4b61af136",
+      "size": 553678
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/eldritch_blast_purple_30ft.webm",
+      "sha": "89b0a87edc2071e78f139ddd63db40a02251e2be",
+      "size": 912031
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/eldritch_blast_purple_5ft.webm",
+      "sha": "ad13c878eb8f294325603570810462933baf9622",
+      "size": 384702
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/eldritch_blast_purple_60ft.webm",
+      "sha": "a990daaeb6f75c6f3d44525c8d418f21137a12aa",
+      "size": 1343734
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/eldritch_blast_purple_90ft.webm",
+      "sha": "04fa85a3d345c141721cd22501e46fd00e5d4b1f",
+      "size": 1745766
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/eldritch_blast_red_15ft.webm",
+      "sha": "4b1634c7c3847fef4d05957225ac1dbce2ef71df",
+      "size": 502596
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/eldritch_blast_red_30ft.webm",
+      "sha": "6709fe68a03bd8f88908d9b94ce3318479ab81ca",
+      "size": 782476
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/eldritch_blast_red_5ft.webm",
+      "sha": "b7483cf6ff7f075a23900ff13d133a38e6b28af5",
+      "size": 355762
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/eldritch_blast_red_60ft.webm",
+      "sha": "af198ff1e5d114b6de137f5593d7071f22df0085",
+      "size": 1270526
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/eldritch_blast_red_90ft.webm",
+      "sha": "56b1ec0495adf529988273ac6f0ac9eb4061d8ce",
+      "size": 1739212
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/eldritch_blast_yellow_15ft.webm",
+      "sha": "d45067b38b1ced0ba34c0f541da80c43db0d3229",
+      "size": 650102
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/eldritch_blast_yellow_30ft.webm",
+      "sha": "6e02b251dafdb4880b2f43995b35cad293ae589a",
+      "size": 1101819
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/eldritch_blast_yellow_5ft.webm",
+      "sha": "92ec1f95e8bdb709f84afc4d450bb71201aa6c2e",
+      "size": 416858
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/eldritch_blast_yellow_60ft.webm",
+      "sha": "44ff1130cbc1f4765a9efa62714be040aa755d8d",
+      "size": 1630582
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/eldritch_blast_yellow_90ft.webm",
+      "sha": "7e98a77c72ac7357796c59050633cd04401f9b80",
+      "size": 2130726
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/fire_bolt_blue_15ft.webm",
+      "sha": "c5859270e0a90ec2462b433e20ab11e33a82d276",
+      "size": 110195
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/fire_bolt_blue_30ft.webm",
+      "sha": "1977200ebac155fa8760a8a1e5779875455fa682",
+      "size": 110881
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/fire_bolt_blue_5ft.webm",
+      "sha": "ad99d6295f43b4b18e26cd4195041b430e7a31d3",
+      "size": 126773
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/fire_bolt_blue_60ft.webm",
+      "sha": "eb9eb4e42aced7885ced9f0085acd662c2a50e78",
+      "size": 136852
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/fire_bolt_blue_90ft.webm",
+      "sha": "5feb6c6a7080718d8e54b768d21354366f5aa287",
+      "size": 130987
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/fire_bolt_green_15ft.webm",
+      "sha": "11525f8179f9b7dc79ef742697668f943c687be1",
+      "size": 114914
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/fire_bolt_green_30ft.webm",
+      "sha": "321e3bbed9bc61f9b21b5622c8de8f1f6807fb6a",
+      "size": 112731
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/fire_bolt_green_5ft.webm",
+      "sha": "df278bf00ed5de95064d63274d122d79cc862a6b",
+      "size": 128709
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/fire_bolt_green_60ft.webm",
+      "sha": "559d277173c26a3370081ef0ad0d60a7b29b2523",
+      "size": 136898
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/fire_bolt_green_90ft.webm",
+      "sha": "e1c922c280554ecf0f79c1ea24bca14e9c6789bc",
+      "size": 221340
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/fire_bolt_purple_15ft.webm",
+      "sha": "4077d9ff4b83b492a8e9ceaaa0d2906c46d9e9bf",
+      "size": 112937
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/fire_bolt_purple_30ft.webm",
+      "sha": "f6c611a844135e5726b3309ab1bd4ea3d9f571a3",
+      "size": 109431
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/fire_bolt_purple_5ft.webm",
+      "sha": "9768fe109580e8d4982b6eae930cb5aa3654240a",
+      "size": 127525
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/fire_bolt_purple_60ft.webm",
+      "sha": "937d691b4feb87043ee6dad569313c4627cee995",
+      "size": 134556
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/fire_bolt_purple_90ft.webm",
+      "sha": "34967b04233ce2b11c8bf66ecc3d27b9969130a5",
+      "size": 142857
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/fire_bolt_red_15ft.webm",
+      "sha": "3cc928e61bba6c0046b97545bad55f048818df6c",
+      "size": 135370
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/fire_bolt_red_30ft.webm",
+      "sha": "94527bfe3139cd773505eabd6673f26700addf73",
+      "size": 134983
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/fire_bolt_red_5ft.webm",
+      "sha": "74be01ccc87927a2384380dcbd0d10ce505fd04f",
+      "size": 149856
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/fire_bolt_red_60ft.webm",
+      "sha": "9e7cb4140a03e41b54dd45b41a6b1313abfb2a7c",
+      "size": 159828
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/fire_bolt_red_90ft.webm",
+      "sha": "bb5cb11fceb90c39234b3e1c17b27b8657914235",
+      "size": 156698
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/fire_bolt_yellow_15ft.webm",
+      "sha": "c8392c61a1c38af5147505f1d4fae3e962c9574e",
+      "size": 114566
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/fire_bolt_yellow_30ft.webm",
+      "sha": "214a0f145ad146e5d950624da1e69f34f4ca5d3f",
+      "size": 112527
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/fire_bolt_yellow_5ft.webm",
+      "sha": "ed239bc2a87496e456f3163b1f4db344279926f1",
+      "size": 128114
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/fire_bolt_yellow_60ft.webm",
+      "sha": "990b03f535ea57aa16d5aba965e68c45214ffee5",
+      "size": 139580
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/fire_bolt_yellow_90ft.webm",
+      "sha": "102a3da63b825578d81a90e367b67d7eacd885d0",
+      "size": 148712
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/frostbite_800x800.webm",
+      "sha": "3c3ead0b962da871021f6c7b8707b563925d0d55",
+      "size": 179896
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/gust_15ft.webm",
+      "sha": "6b9f83d91e902223c27b8adb34cff5b3e8679dbb",
+      "size": 147159
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/gust_800x800.webm",
+      "sha": "dca3e7d3da62cdc3b21a48829d47c0faa8667229",
+      "size": 214971
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/lightning_lure_blue_15ft.webm",
+      "sha": "915e494e03d288a324b08c6b93c028ccbabd9dcd",
+      "size": 167978
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/lightning_lure_green_15ft.webm",
+      "sha": "ddefa085f6d2ee0a1a3227833f2b58bfebfee920",
+      "size": 130001
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/lightning_lure_purple_15ft.webm",
+      "sha": "b557b9a5b8d12690b38b59401c099526046e526d",
+      "size": 166476
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/lightning_lure_red_15ft.webm",
+      "sha": "56465aeb28ed29bbe89c01f8aa0e6e7a46c93c3b",
+      "size": 124023
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/lightning_lure_yellow_15ft.webm",
+      "sha": "c44f917c2f8d7cc38ec88255ed2a24ffe9e3d356",
+      "size": 179426
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/mending_blue_800x800.webm",
+      "sha": "2377232e77159d32461f924f767ee9c6839a92ce",
+      "size": 51033
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/mending_green_800x800.webm",
+      "sha": "b310d36f392d690cab168286b004e32ddc3e4985",
+      "size": 55271
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/mending_purple_800x800.webm",
+      "sha": "75517f2f9ca89d1f3e1ba190265a3d846f80f67d",
+      "size": 51004
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/mending_red_800x800.webm",
+      "sha": "2c9531ff224c480a22b5cbaa33d528daf2d0428e",
+      "size": 52867
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/mending_yellow_800x800.webm",
+      "sha": "44944c0cb0862a630b454a64e3925b5c8bdea918",
+      "size": 56478
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/poison_spray_blue_10ft.webm",
+      "sha": "e7771cc0eed5f27cdfb6cfd34cd206013e23440b",
+      "size": 99964
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/poison_spray_green_10ft.webm",
+      "sha": "ff174b8c3d5907e9ec33cd9c5d12c25dadafe21d",
+      "size": 102963
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/poison_spray_purple_10ft.webm",
+      "sha": "fa174452a4fe40ba71fe350e0b3b398572e7e046",
+      "size": 97881
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/poison_spray_red_10ft.webm",
+      "sha": "3b49ab849450078f66c879ead99a4b826c275114",
+      "size": 99319
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/poison_spray_yellow_10ft.webm",
+      "sha": "bd3704a62a403dcd5bd3b1313edccf328bbd0cb0",
+      "size": 99071
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/ray_of_frost_15ft.webm",
+      "sha": "66e3094a6b014e31885de2db715aea41b6e705f0",
+      "size": 128670
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/ray_of_frost_30ft.webm",
+      "sha": "576643585b70ee573f5475ca6af39e1cd30e2776",
+      "size": 171463
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/ray_of_frost_5ft.webm",
+      "sha": "992a0cc4fa14d1950bbe5ad7d3750b690c481514",
+      "size": 77492
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/ray_of_frost_60ft.webm",
+      "sha": "cade58a8e49b761e2cc79dbba33857bbfbda8578",
+      "size": 251352
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/sacred_flame_blue_800x800.webm",
+      "sha": "eb1c7ecb3d5962db2b1ac53dd5d94a9aca17b948",
+      "size": 299381
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/sacred_flame_green_800x800.webm",
+      "sha": "75e524382d6e6892e1e63a68f6883f781eb4c0ad",
+      "size": 302023
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/sacred_flame_purple_800x800.webm",
+      "sha": "56729556dd4e07efd14aff2b4f5404b18af28350",
+      "size": 239909
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/sacred_flame_red_800x800.webm",
+      "sha": "bae3eac697fa85aabf55f74eef0d07e06fe80fd5",
+      "size": 317266
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/sacred_flame_yellow_800x800.webm",
+      "sha": "d856393311e2924598bf8a477a31c39d397adfd4",
+      "size": 299745
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/shocking_grasp_blue_5ft.webm",
+      "sha": "b0f3dc3d9370ad0b03583bb8b04428838c3f3bef",
+      "size": 114148
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/cantrips/shocking_grasp_green_5ft.webm",
+      "sha": "95579a43ae745e9cb008322e5b4fc556e5d1ce27",
+      "size": 87474
+    },
+    {
+      "library": "cartoon",
       "path": "spell-effects/cartoon/earth/debris_01_800x800.webm",
       "sha": "0a3bba430468d30ed141bc6d0537cb5ae7ecddb6",
       "size": 82739
