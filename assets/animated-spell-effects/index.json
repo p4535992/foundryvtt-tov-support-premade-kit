@@ -8066,6 +8066,96 @@
     },
     {
       "library": "classic",
+      "path": "spell-effects/misc/tentacles_CIRCLE_01.webm",
+      "sha": "a7908bd79e49018d851000832822743966109944",
+      "size": 10827373
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/misc/tentacles_RAY_01.webm",
+      "sha": "1da33532428bfdb87fe94df251efe03ea7799e06",
+      "size": 3523162
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/misc/trident_blue_CIRCLE_01.webm",
+      "sha": "8602b548ce0aa68b8b7e091dd736c95c39adf47f",
+      "size": 3008290
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/misc/trident_green_CIRCLE_02.webm",
+      "sha": "a73cc8d53663f15cbb97c1d105ffbfc707f939ee",
+      "size": 2888315
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/misc/trident_purple_CIRCLE_03.webm",
+      "sha": "731ff798e484db360f9f9d65c50752c5aa103523",
+      "size": 3420078
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/misc/trident_red_CIRCLE_04.webm",
+      "sha": "39bc574335e6f964c6001484533807ee82e4e08c",
+      "size": 3096844
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/misc/trident_white_CIRCLE_05.webm",
+      "sha": "323168b6d8155a07c092dca6df8a47c6bf74cd77",
+      "size": 2751546
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/misc/trident_yellow_CIRCLE_06.webm",
+      "sha": "9cb43611015357d258f5b2afb5c397338164fa92",
+      "size": 2772997
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/misc/web_spider_blue_CIRCLE_01.webm",
+      "sha": "6dc892dcb07402040f5f14031f01a8e33e1296ca",
+      "size": 5933674
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/misc/web_spider_green_CIRCLE_02.webm",
+      "sha": "59d7ff8da965790f51217c7bfbaa4ef7feac2c99",
+      "size": 6536133
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/misc/web_spider_purple_CIRCLE_03.webm",
+      "sha": "748ccaef40278a188926f745ece6d1ecb8242891",
+      "size": 6200320
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/misc/web_spider_realistic_CIRCLE_01.webm",
+      "sha": "85e027f81569552cf21f00975153d3772ba7f76d",
+      "size": 2952428
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/misc/web_spider_red_CIRCLE_04.webm",
+      "sha": "c95b792e4a61e99f716c6a0cda74def3359306e2",
+      "size": 6322448
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/misc/web_spider_yellow_CIRCLE_05.webm",
+      "sha": "39751ae820b98e33d48ff5fd098094af1c58a51a",
+      "size": 5284199
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/misc/wings_RECTANGLE_01.webm",
+      "sha": "d9a2a3cc4faed3a17d14bd15de59e8a5d7279a37",
+      "size": 720865
+    },
+    {
+      "library": "classic",
       "path": "spell-effects/scifi/antimatter_beam_01.webm",
       "sha": "6abeae23f7df5707b1ba42072f64ef4939432a4f",
       "size": 507663
@@ -8090,6 +8180,12 @@
     },
     {
       "library": "classic",
+      "path": "spell-effects/scifi/projector_rays_01.webm",
+      "sha": "71398ca9060d92c363f76a64d632c963299874d6",
+      "size": 3903589
+    },
+    {
+      "library": "classic",
       "path": "spell-effects/scifi/shotgun_blast_01.webm",
       "sha": "631c802637518c7a1b4a8a29c2468a0478833be7",
       "size": 137644
@@ -8099,6 +8195,30 @@
       "path": "spell-effects/scifi/slash_01.webm",
       "sha": "a004114af652e988991cb87db28620e88aaef73b",
       "size": 31181
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/water/water_blast_RAY_01.webm",
+      "sha": "4a3ae5e9998462d2f96e86b5519c07f3093222e3",
+      "size": 2859567
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/water/water_blast_RAY_02.webm",
+      "sha": "8b35fab29a110cba5b326436a38247ecabf72794",
+      "size": 7059630
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/water/water_blast_RAY_03.webm",
+      "sha": "c1363c441771a3e40385d804b54d288d9c6b361c",
+      "size": 2924868
+    },
+    {
+      "library": "classic",
+      "path": "spell-effects/water/water_fall_SQUARE_01.webm",
+      "sha": "5b781e9b30e412b535da569abee3c2a747ad0942",
+      "size": 14433119
     }
   ]
 }
