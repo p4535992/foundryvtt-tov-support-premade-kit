@@ -2414,6 +2414,342 @@
     },
     {
       "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_02_800x800.webm",
+      "sha": "7d149cca96edefd32d69c22d08149867adb6ab55",
+      "size": 177504
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_03_800x800.webm",
+      "sha": "63ddef9fb65954e6277be4433dd9958f491ad551",
+      "size": 85164
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_04_800x800.webm",
+      "sha": "e6b3b90fd5dc049e393aa3752f84401d27e6184a",
+      "size": 69483
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_05_800x800.webm",
+      "sha": "8a7e64f2fd1aafa97fdb4e10b1052ec327a3f044",
+      "size": 85386
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_06_800x800.webm",
+      "sha": "cafdbe9e45125eb0b2c7b321f0ad340533af1271",
+      "size": 99398
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_07_800x800.webm",
+      "sha": "abb5724b9f93f2e23ccbdcf783bc7f031cdead02",
+      "size": 333056
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_08_800x800.webm",
+      "sha": "a7b8d2271151aefc36ab777a4f53d4feb3c7c195",
+      "size": 104538
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_09_800x800.webm",
+      "sha": "33b2d88b30632dde867750e7e4e2ea668c952cbb",
+      "size": 203320
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_10_800x800.webm",
+      "sha": "4a8beedd0094bf5a00f46db17c479d85905708a4",
+      "size": 155220
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_11_800x800.webm",
+      "sha": "ccd0dbcecd5c26ce6175dd0342d0038bb5c72fae",
+      "size": 237166
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_12_800x800.webm",
+      "sha": "564a7745e71b0bb0fa04cd12739aca7574e0aed0",
+      "size": 139238
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_13_800x800.webm",
+      "sha": "d8a19745f07f24d68ff685cc4c06357d2215c7af",
+      "size": 203486
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_14_800x800.webm",
+      "sha": "48a8f6d212b4a791228d0cb4d2b1d7007008452a",
+      "size": 172138
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_15_800x800.webm",
+      "sha": "1a82272290862200e9154e253f158474a794f166",
+      "size": 84653
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_16_800x800.webm",
+      "sha": "6cbb09a9b719190d75bf703f18a53b88da3958ef",
+      "size": 86494
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_17_800x800.webm",
+      "sha": "a7d9add15f1d95bbb587b942e500804bd8ed9448",
+      "size": 95887
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_18_800x800.webm",
+      "sha": "9d4677001300deec7d260d63d65db885e97ea6ac",
+      "size": 462071
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_19_800x800.webm",
+      "sha": "e6e63d1b83ce3c522656bb36eec27eead7f15b17",
+      "size": 84737
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_20_800x800.webm",
+      "sha": "c4ee4b0705bb4dd5db541b92278dc3326df481a9",
+      "size": 136620
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_21_800x800.webm",
+      "sha": "fea4b82f586ee049748c686b48ee061d12ad4ba6",
+      "size": 86510
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_22_800x800.webm",
+      "sha": "580eb8a169ec3502fe9df3892d5c8632ad03330f",
+      "size": 61541
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_23_800x800.webm",
+      "sha": "37e84cd4b6413642768bdc5d5a767bfe61a1b3bc",
+      "size": 115396
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_24_800x800.webm",
+      "sha": "c7b8294310cd039db601f8e1c0e5d164ae292a3d",
+      "size": 95870
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_25_800x800.webm",
+      "sha": "330d492ef5df90ab502c1b3f2afd037046999d67",
+      "size": 61068
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_26_800x800.webm",
+      "sha": "53d81298dc8a10af47dee09eedcbf09f7144ef6c",
+      "size": 96683
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_27_800x800.webm",
+      "sha": "3952dc83451cd5103fb5ddfb8553fa2dc78ad771",
+      "size": 73421
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_28_800x800.webm",
+      "sha": "da3b340c6d7f5f4a5e466c44b5463d4e9c4729bd",
+      "size": 82319
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_29_800x800.webm",
+      "sha": "171945984d02af93f841754afa7c37ee529daa55",
+      "size": 204932
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_30_800x800.webm",
+      "sha": "d72a1a70bb7d232e285db5d18ea6e8378a962b7c",
+      "size": 134560
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_31_800x800.webm",
+      "sha": "e098800e22fd41684d6322345789d2b5ca6038d2",
+      "size": 533120
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_32_800x800.webm",
+      "sha": "d63fee3eeee8f6d0c46d433f21d48e3b2752ed1b",
+      "size": 778519
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_33_800x800.webm",
+      "sha": "23bbe73f790d706d11306988cf392f902ea1e7be",
+      "size": 74448
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_34_800x800.webm",
+      "sha": "9a70196d654bd80d48de72b0de2cfb57d110bcd4",
+      "size": 71286
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_35_800x800.webm",
+      "sha": "829ba6beaaf1539f7385796e9357edae3df80bfd",
+      "size": 71960
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_ball_CIRCLE.webm",
+      "sha": "6a49d3e533b2bf9d52dfa6c902e23f4e91f0c3fd",
+      "size": 312539
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_beam_RAY_02.webm",
+      "sha": "8f88ab04335733a495fffc44efeb0cd1ba960f7c",
+      "size": 99768
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_beam_RECTANGLE_01_l2r.webm",
+      "sha": "530579a97a1e91ab30acee6276a661a5f89733f1",
+      "size": 324599
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_blast_CONE_05.webm",
+      "sha": "85f346b95b1797d3a238fd432de522a5b4d72860",
+      "size": 106747
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_blast_RAY_01.webm",
+      "sha": "b7224bd659b50e14cc9b6e436731611e0979cc64",
+      "size": 324599
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_blast_RAY_03.webm",
+      "sha": "481af343f780385f0582c25c0c449cd31850abdd",
+      "size": 164258
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_blast_RAY_04.webm",
+      "sha": "e4db95f4fd0713c4ea122230deade8ad575e7805",
+      "size": 95217
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_blast_RAY_05.webm",
+      "sha": "aaebdee3eb23f51d4a7f3144da32b38b7abc1f42",
+      "size": 119081
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_blasts_RECTANGLE_01.webm",
+      "sha": "94bd72dfad5473ea27283f74011f543d6840d63e",
+      "size": 524784
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_blasts_SQUARE_01.webm",
+      "sha": "bca3c4d74ac4a3003cd42fd423434b9ee1cf433e",
+      "size": 203952
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_explosion_SQUARE_01.webm",
+      "sha": "b5d8d27ad9214b3d08ff20d27d2d3ffae1622d62",
+      "size": 313651
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_flash_CIRCLE.webm",
+      "sha": "b1b02722972fb461a7b65db116edd105c6636178",
+      "size": 47323
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_pulse_blue_CIRCLE.webm",
+      "sha": "733200afb4017e681bff7572d595bc84ccdd709a",
+      "size": 76831
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_pulse_green_CIRCLE.webm",
+      "sha": "3a9ad6ce2fe89f9884b4af7973dee797474b06dd",
+      "size": 67714
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_pulse_purple_CIRCLE.webm",
+      "sha": "3ba6f81eaac90f9e3164abac8491a04ee5048be7",
+      "size": 77144
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_pulse_red_CIRCLE.webm",
+      "sha": "cdd6f0be7af3a3c0ba215e7c4ba0f8e017d011f0",
+      "size": 67197
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_pulse_yellow_CIRCLE.webm",
+      "sha": "2ba8c06bac278e08a80446e3797cb0ceaf7b3fc7",
+      "size": 109623
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_quickburst_SQUARE_02.webm",
+      "sha": "d7318eadcfb764f41b52ed8b01f0061d57f64055",
+      "size": 926075
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_spark_CIRCLE_01.webm",
+      "sha": "850b68614ea1cd8a76908093f027261b574717e0",
+      "size": 58472
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_spark_CIRCLE_02.webm",
+      "sha": "6da863c0fce57c180d7f5c9f54a0f87f7a786909",
+      "size": 51255
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_tentacles_SQUARE.webm",
+      "sha": "22f598ae03a26d37c53392542e9901a076bf773e",
+      "size": 107533
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/energy/energy_wheel_loop_CIRCLE.webm",
+      "sha": "83c7f312537e2e99127dd4e1a603cb2e3733f682",
+      "size": 148760
+    },
+    {
+      "library": "cartoon",
       "path": "spell-effects/cartoon/explosions/explosions_01_800x800.webm",
       "sha": "34a7a2f7ac7b80085cc88a477707dd65befda908",
       "size": 289877
@@ -2522,9 +2858,273 @@
     },
     {
       "library": "cartoon",
+      "path": "spell-effects/cartoon/fire/fire_01_800x800.webm",
+      "sha": "feb85e86da3aa85a780c21ee31d9a6ef41a98f67",
+      "size": 282616
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/fire/fire_02_800x800.webm",
+      "sha": "afa95babc387d71e5e82dfd7f9bb687ca2d0baef",
+      "size": 167004
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/fire/fire_03_800x800.webm",
+      "sha": "7606bd0cc58a9ac500e25adb56a51d970c55364d",
+      "size": 355877
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/fire/fire_04_800x800.webm",
+      "sha": "b8b7cb9aad72aa7afb6410462fe093677ba31bf4",
+      "size": 46047
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/fire/fire_05_800x800.webm",
+      "sha": "db4ad69e79d3a680d041e0a8227ce133a2657957",
+      "size": 272072
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/fire/fire_06_800x800.webm",
+      "sha": "fdec87f3d17e4c5a768c3ac5feda5cc704ff2487",
+      "size": 179201
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/fire/fire_062_800x800.webm",
+      "sha": "37da293d9c8cf4dd4df074cf0fa8a27ae2d4c553",
+      "size": 35334
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/fire/fire_064_800x800.webm",
+      "sha": "e7e84944bd6e1161f4583afd553cb07d704a48ea",
+      "size": 241993
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/fire/fire_066_800x800.webm",
+      "sha": "1b963f2006bbc280e98833985194f656a292c371",
+      "size": 409291
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/fire/fire_068_800x800.webm",
+      "sha": "754c9cc04eba3298fc029ed46ff35498af40fb82",
+      "size": 129997
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/fire/fire_07_800x800.webm",
+      "sha": "59d25aa7d14ac55c29901921f5ee42eed570d3b2",
+      "size": 205244
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/fire/fire_070_800x800.webm",
+      "sha": "6613b8dab6bc9cc1ec6a5c806814b8e4085d1548",
+      "size": 309316
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/fire/fire_072_800x800.webm",
+      "sha": "fa465e2295b0efd30b6bcbbf213ee7a0f9e31eba",
+      "size": 55323
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/fire/fire_074_800x800.webm",
+      "sha": "a37e09662178330788d16f2e66cb7d62221a1860",
+      "size": 182842
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/fire/fire_076_800x800.webm",
+      "sha": "1390fefec6566c6e3b559c6fea199711f547036e",
+      "size": 394101
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/fire/fire_078_800x800.webm",
+      "sha": "8173c2b2607ae7c192b1798c65c535291078df02",
+      "size": 414272
+    },
+    {
+      "library": "cartoon",
       "path": "spell-effects/cartoon/fire/fire_08_800x800.webm",
       "sha": "39f5085dcd449240d5c84b97dc3719301457148f",
       "size": 34480
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/fire/fire_080_800x800.webm",
+      "sha": "e673d511589cc7962c5d30010785444ea0a87735",
+      "size": 230474
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/fire/fire_082_800x800.webm",
+      "sha": "c27c97725f3859d7e700089ba8e897b019831673",
+      "size": 329640
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/fire/fire_084_800x800.webm",
+      "sha": "772e13368281234d074c4656be1585fe455eb4db",
+      "size": 658235
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/fire/fire_086_800x800.webm",
+      "sha": "1656214c9599217dadb74ff61db7b558713890ca",
+      "size": 300363
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/fire/fire_088_800x800.webm",
+      "sha": "c0594670634a36c46f5a2889cd68c99f73332036",
+      "size": 234947
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/fire/fire_09_800x800.webm",
+      "sha": "2303826d57e028f7ca67f4ec2d165ec41bbdd637",
+      "size": 236694
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/fire/fire_090_800x800.webm",
+      "sha": "c7d735d58d60a5847bab1ec15ac69417ec7196f7",
+      "size": 335203
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/fire/fire_092_800x800.webm",
+      "sha": "fda02d95557c55c743fb3f3359fd2b7f0fa53f50",
+      "size": 415507
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/fire/fire_094_800x800.webm",
+      "sha": "b2850ab85255ea82855287257928945a5a5f90af",
+      "size": 208936
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/fire/fire_096_800x800.webm",
+      "sha": "5e2f021b2afc969ba1caedc527d4650c8fc56897",
+      "size": 218347
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/fire/fire_098_800x800.webm",
+      "sha": "3ea0555ff357ffe39d1fb69f9a07a629fdb8efd9",
+      "size": 217480
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/fire/fire_10_800x800.webm",
+      "sha": "2ac5031ba760e4d6bc10d5eb1454120fba7e535b",
+      "size": 192887
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/fire/fire_100_800x800.webm",
+      "sha": "e4d6f8eff91e54889c751ebbc8dd9bede62bc009",
+      "size": 287625
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/fire/fire_102_800x800.webm",
+      "sha": "2e3b8815a2af24b54e903412b67d8d4e282bc303",
+      "size": 196604
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/fire/fire_104_800x800.webm",
+      "sha": "6eab865e8b4b1fedc2138008ebe5976a5942d460",
+      "size": 265824
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/fire/fire_106_800x800.webm",
+      "sha": "deb5722fd910b98b2d69b79585b39bce47593f34",
+      "size": 187636
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/fire/fire_108_800x800.webm",
+      "sha": "be335a950a2f30f48c7cfe6b9d75dcda87ffb257",
+      "size": 145147
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/fire/fire_11_800x800.webm",
+      "sha": "1f54452fb2334871503850175aa6c4efa1fd831e",
+      "size": 157061
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/fire/fire_110_800x800.webm",
+      "sha": "afb1e1f9c87553258a17ca2da9ae6a3956727170",
+      "size": 199263
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/fire/fire_112_800x800.webm",
+      "sha": "a0af174d4544af8da1b160d60985755959466a4c",
+      "size": 285063
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/fire/fire_114_800x800.webm",
+      "sha": "9dc4a5da98edc487c087b2c489bacb5b22efb112",
+      "size": 265240
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/fire/fire_116_800x800.webm",
+      "sha": "6dfc3f9dd9d0ef7aaec8d54f5af1cd978a091997",
+      "size": 182124
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/fire/fire_118_800x800.webm",
+      "sha": "6bfb131c57c5b077c3a8f3a140b717ed74a542eb",
+      "size": 458805
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/fire/fire_12_800x800.webm",
+      "sha": "2dca38fb3c759070dc479e6c6f7dd6b8f8447815",
+      "size": 176598
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/fire/fire_120_800x800.webm",
+      "sha": "3c177d5f091cf2b093695191d0000e07f2de8c14",
+      "size": 222769
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/fire/fire_13_800x800.webm",
+      "sha": "756e8ef1bbc33fcf6d5141a2b6e3156fedd027d4",
+      "size": 244390
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/fire/fire_14_800x800.webm",
+      "sha": "1360df5234bbb836b625a7a7b36fe5dbea0b3a5b",
+      "size": 331925
+    },
+    {
+      "library": "cartoon",
+      "path": "spell-effects/cartoon/fire/fire_15_800x800.webm",
+      "sha": "763631d93238204fa32fc6938c5e683153d8cd8a",
+      "size": 418336
     },
     {
       "library": "cartoon",
